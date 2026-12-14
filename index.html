@@ -102,11 +102,11 @@
   .media .report-head{padding-bottom:12px}
   .media .report-head strong{font-size:18px}
 
-  .areas{background:#ffffff;border-bottom:1px solid var(--line)}
+  .areas{background:var(--sage);border-bottom:1px solid #cddfd1}
   .areas .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding-top:24px;padding-bottom:24px;font-size:15px}
   .areas svg{width:22px;height:22px;fill:none;stroke:var(--saffron-d);stroke-width:2;flex-shrink:0}
   .areas b{color:var(--green);font-weight:600;font-size:17px}
-  .areas-eg{color:var(--muted)}
+  .areas-eg{color:#4a5a52}
 
   /* ---------- quick booking ---------- */
   .book{background:#fff;border-bottom:1px solid var(--line)}
@@ -361,6 +361,10 @@
     .slides{height:auto;aspect-ratio:4/3;touch-action:pan-y}
     .media .report{position:static;width:auto;margin:-48px 16px 0;position:relative}
     section{padding:44px 0}
+    .areas .wrap{display:grid;grid-template-columns:22px 1fr;gap:4px 12px;padding-top:18px;padding-bottom:18px}
+    .areas svg{margin-top:1px}
+    .areas b{font-size:16.5px;line-height:1.35}
+    .areas-eg{grid-column:2;font-size:14.5px;line-height:1.55}
     .closing{padding:52px 0}
     .head{margin-bottom:24px}
     .head h2{font-size:34px}
