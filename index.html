@@ -191,6 +191,29 @@
   .plans-foot span::before{content:"✓";color:#1f8a5b;font-weight:700;margin-right:6px}
   .note{margin-top:20px;font-size:14px;color:var(--muted)}
 
+  .rules{background:#fff}
+  .rules-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  .rule{display:flex;flex-direction:column;gap:14px;padding:34px;border-radius:20px;border:1px solid var(--line);background:var(--cream);color:var(--ink);text-decoration:none;transition:transform .2s,box-shadow .2s}
+  .rule:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgba(15,61,46,.45)}
+  .rule-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .rule-icon{width:52px;height:52px;border-radius:14px;background:var(--sage);display:flex;align-items:center;justify-content:center}
+  .rule-icon svg{width:26px;height:26px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .rule-tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--saffron-d)}
+  .rule h3{font-size:28px}
+  .rule>p{color:var(--muted);font-size:16px}
+  .rule ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .rule li{display:flex;gap:10px;font-size:15.5px;color:#33433b}
+  .rule li::before{content:"";flex:0 0 18px;height:18px;margin-top:3px;border-radius:50%;background:var(--sage) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317533f' stroke-width='3.2'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/10px no-repeat}
+  .rule-link{margin-top:auto;padding-top:18px;border-top:1px dashed var(--line);font-weight:600;color:var(--green)}
+  .rule-link span{border-bottom:1.5px solid var(--saffron);padding-bottom:2px}
+  .rule.dark{background:var(--green);border-color:var(--green);color:#fff}
+  .rule.dark .rule-icon{background:var(--saffron)}
+  .rule.dark .rule-tag{color:var(--saffron)}
+  .rule.dark>p{color:#b9cdc3}
+  .rule.dark li{color:#e2ece7}
+  .rule.dark li::before{background-color:rgba(255,255,255,.14);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0a534' stroke-width='3.2'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+  .rule.dark .rule-link{color:#fff;border-top-color:rgba(255,255,255,.18)}
+
   .trust{background:var(--green);color:#fff;position:relative;overflow:hidden}
   .trust-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:start}
   .trust .eyebrow{color:var(--saffron)}
@@ -272,6 +295,8 @@
     .svc,.svc:nth-child(4),.svc:nth-child(5){grid-column:auto}
     .how-grid{grid-template-columns:1fr;gap:48px}
     .trust-grid{grid-template-columns:1fr;gap:44px}
+    .rules-grid{grid-template-columns:1fr}
+    .rule h3{font-size:24px}
     .faq-grid{grid-template-columns:1fr;gap:28px}
     .faq-side{position:static}
     .faq-side h2{font-size:34px}
@@ -283,7 +308,7 @@
   @media (max-width:520px){
     .promises{grid-template-columns:1fr}
     .pr-wide{flex-direction:column;align-items:flex-start}
-    .svc,.plan{padding:24px}
+    .svc,.plan,.rule{padding:24px}
     .nav-cta{padding:10px 14px}
   }
 </style>
@@ -467,7 +492,7 @@
             <li>Photo &amp; video proof<span class="yes" aria-label="Included"></span></li>
             <li class="off">Parent visits each month<span class="no" aria-label="Not included"></span></li>
             <li class="off">Plot or house checks each month<span class="no" aria-label="Not included"></span></li>
-            <li class="off">All household bills paid<span class="no" aria-label="Not included"></span></li>
+            <li class="off">Household bills paid for you<span class="no" aria-label="Not included"></span></li>
             <li class="off">Discount on extra tasks<span class="no" aria-label="Not included"></span></li>
             <li class="off">One dedicated family agent<span class="no" aria-label="Not included"></span></li>
             <li class="off">Priority same-day bookings<span class="no" aria-label="Not included"></span></li>
@@ -485,7 +510,7 @@
             <li>Photo &amp; video proof<span class="yes" aria-label="Included"></span></li>
             <li>Parent visits each month<b>1</b></li>
             <li>Plot or house checks each month<b>1</b></li>
-            <li>All household bills paid<span class="yes" aria-label="Included"></span></li>
+            <li>Household bills paid for you<span class="yes" aria-label="Included"></span></li>
             <li>Discount on extra tasks<b>10%</b></li>
             <li class="off">One dedicated family agent<span class="no" aria-label="Not included"></span></li>
             <li class="off">Priority same-day bookings<span class="no" aria-label="Not included"></span></li>
@@ -503,15 +528,51 @@
             <li>Photo &amp; video proof<span class="yes" aria-label="Included"></span></li>
             <li>Parent visits each month<b>2</b></li>
             <li>Plot or house checks each month<b>1</b></li>
-            <li>All household bills paid<span class="yes" aria-label="Included"></span></li>
+            <li>Household bills paid for you<span class="yes" aria-label="Included"></span></li>
             <li>Discount on extra tasks<b>15%</b></li>
             <li>One dedicated family agent<span class="yes" aria-label="Included"></span></li>
             <li>Priority same-day bookings<span class="yes" aria-label="Included"></span></li>
         </ul>
       </div>
     </div>
-    <div class="plans-foot"><span>Pay in £, $ or AED</span><span>No contract, cancel anytime</span><span>Full refund if a task isn't done</span></div>
-    <p class="note" style="text-align:center">Introductory prices.</p>
+    <div class="plans-foot"><span>Pay in £, $ or AED</span><span>No contract, cancel anytime</span><span><a href="refund.html">Full refund if a task isn't done</a></span></div>
+    <p class="note" style="text-align:center">Introductory prices. All prices are our service fee. <a href="#rules">See what's included</a></p>
+  </div>
+</section>
+
+<section id="rules" class="rules">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Our rules</span>
+      <h2>Clear rules, no surprises</h2>
+      <p>Before you book, see exactly what you pay for and when you get your money back.</p>
+    </div>
+    <div class="rules-grid">
+      <a class="rule" href="terms.html">
+        <div class="rule-top"><span class="rule-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span><span class="rule-tag">Terms of service</span></div>
+        <h3>You pay our service fee only</h3>
+        <p>Our price covers our work. Any cost that comes with the job is yours, and you see it before we pay.</p>
+        <ul>
+          <li>Bills, office fees, gifts and medicines are paid by you</li>
+          <li>We tell you the amount first and send the receipt</li>
+          <li>Real photos and video from every visit, never stock pictures</li>
+          <li>We do our best to finish your work on time</li>
+        </ul>
+        <span class="rule-link"><span>Read our terms</span> →</span>
+      </a>
+      <a class="rule dark" href="refund.html">
+        <div class="rule-top"><span class="rule-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><span class="rule-tag">Refund policy</span></div>
+        <h3>Your money back if we let you down</h3>
+        <p>You trust us with your family and your property. If we fail that trust, you don't pay.</p>
+        <ul>
+          <li>Full refund if we don't provide the service</li>
+          <li>Refund if an agent is rude or disrespectful during a task</li>
+          <li>Money not yet spent for you is returned</li>
+          <li>Just message us on WhatsApp to ask</li>
+        </ul>
+        <span class="rule-link"><span>Read refund policy</span> →</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -533,7 +594,7 @@
         <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M15 10h3M15 13h3"/></svg></span><h3>Verified &amp; trained agents</h3><p>Every agent is CNIC verified and trained by us before they visit your family or property.</p></div>
         <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 10l5-3v10l-5-3z"/><rect x="3" y="6" width="12" height="12" rx="2"/></svg></span><h3>Proof, every time</h3><p>Photos and video with the time and location. No proof, no charge.</p></div>
         <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-3.6 3.8-5.5 7-5.5s6 1.9 7 5.5"/></svg></span><h3>One familiar face</h3><p>Your parents deal with the same agent, not a new stranger each time.</p></div>
-        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><h3>Money-back promise</h3><p>If we can't complete a task, you get a full refund.</p></div>
+        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><h3>Money-back promise</h3><p>If we can't complete a task, you get a full refund. <a href="refund.html" style="color:var(--saffron)">Refund policy →</a></p></div>
         <div class="pr pr-wide"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span><div><h3>A receipt for every rupee</h3><p>When we pay bills or buy something for your family, you get the receipt on WhatsApp.</p></div></div>
     </div>
   </div>
@@ -551,6 +612,7 @@
         <details name="faq"><summary>Which areas do you cover?</summary><p>All of Rawalpindi and Islamabad, including DHA, Bahria Town, B-17, Gulberg Greens, Saddar, Satellite Town and every CDA sector.</p></details>
         <details name="faq"><summary>How quickly can you visit?</summary><p>Most visits happen within two working days of booking. Urgent visits can often be arranged the same day.</p></details>
         <details name="faq"><summary>Who are your agents?</summary><p>Local people from the twin cities. Every agent is CNIC verified and trained by us, and you get their name and photo before the first visit.</p></details>
+        <details name="faq"><summary>Who pays for bills, fees and gifts?</summary><p>You do. Our prices are a service fee for doing the work. Bill amounts, office fees and the cost of gifts are extra. We tell you the amount first and send you the receipt. See our <a href="terms.html">terms</a>.</p></details>
         <details name="faq"><summary>How do I pay from the UK or the Gulf?</summary><p>Once the price is agreed, we send you a secure payment link in pounds, dollars or dirhams.</p></details>
         <details name="faq"><summary>My parents don't use a smartphone. Is that a problem?</summary><p>Not at all. Your parents don't need to do anything. We coordinate everything with you, and the agent simply visits them.</p></details>
         <details name="faq"><summary>Can I cancel a monthly plan?</summary><p>Yes, anytime. There is no contract. Your plan runs until the end of the month you have paid for.</p></details>
@@ -572,6 +634,7 @@
 <footer>
   <div class="wrap">
     <span class="foot-brand"><svg viewBox="6 6 36 36" aria-hidden="true"><path d="M9 40 24 9l15 31" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="30" r="4.2" fill="#f0a534"/></svg>© 2026 Amanat · Rawalpindi &amp; Islamabad</span>
+    <span class="foot-links"><a href="terms.html">Terms</a> · <a href="refund.html">Refund policy</a></span>
     <span><a href="mailto:aizazmalik650@gmail.com">aizazmalik650@gmail.com</a> · <a href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20get%20in%20touch%20with%20you.">+92 321 9554651</a> · amanatpak.com</span>
   </div>
 </footer>
