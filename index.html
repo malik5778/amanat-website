@@ -5,10 +5,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amanat — Plot checks, parent care and errands in Rawalpindi &amp; Islamabad</title>
 <meta name="description" content="For Pakistanis living abroad. A verified Amanat agent checks your plot, visits your parents, pays bills and handles paperwork in Rawalpindi and Islamabad, with photo and video proof on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amanat">
+<meta property="og:title" content="Amanat: we go there, so you don't have to fly home">
+<meta property="og:description" content="Plot checks, parent visits, bill payments, paperwork and gift delivery in Rawalpindi and Islamabad, with photo and video proof on WhatsApp.">
+<meta property="og:url" content="https://amanatpak.com/">
+<meta property="og:image" content="https://amanatpak.com/parents.jpg">
+<meta property="og:image:alt" content="An elderly Pakistani couple smiling together at home">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=Outfit:wght@500;600&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500&text=%D8%A7%D9%85%D8%A7%D9%86%D8%AA&display=swap" rel="stylesheet">
 <style>
   :root{
     --green:#0f3d2e; --green2:#17533f; --saffron:#f0a534; --saffron-d:#d88d1d;
@@ -21,6 +30,7 @@
   body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
   a{color:inherit}
   h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;margin:0;line-height:1.1}
+  h1,h2{text-wrap:balance}
   p{margin:0}
   .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
   .eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--saffron-d);margin-bottom:16px}
@@ -41,13 +51,12 @@
   .logo-mark{width:30px;height:30px;flex-shrink:0}
   .brand-text{display:flex;flex-direction:column;line-height:1.1}
   .brand-text b{font-family:"Outfit",var(--sans);font-weight:600;font-size:21px;letter-spacing:.18em;text-transform:uppercase;color:var(--green);line-height:1;padding-top:3px}
-  .brand-text small{font-size:12px;letter-spacing:.06em;color:var(--muted);margin-top:3px}
   .nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;font-size:15px}
   .nav ul a{display:block;padding:10px 14px;border-radius:8px;text-decoration:none;color:#3f4e47;font-weight:500;transition:background .15s,color .15s}
   .nav ul a:hover{background:var(--sage);color:var(--green)}
   .nav-cta{justify-self:end;padding:12px 20px;font-size:15px}
   .nav-cta svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2.2}
-  .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center;padding:44px 0 56px}
+  .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center;padding-top:44px;padding-bottom:56px}
   .hero .eyebrow{color:var(--saffron)}
   .hero h1{font-size:58px;color:#fff}
   .hero h1 em{font-style:normal;color:var(--saffron)}
@@ -63,12 +72,7 @@
   .report li span{color:var(--muted)}
   .report li b{font-weight:600;text-align:right}
   .tick{color:#1f8a5b}
-  .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-top:4px}
-  .thumbs div{aspect-ratio:1;border-radius:8px;background:var(--sage)}
-  .thumbs div:nth-child(2){background:var(--sand)}
-  .thumbs div:nth-child(3){background:var(--sky)}
-  .thumbs div:nth-child(4){background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600}
-  .report small{display:block;margin-top:14px;color:var(--muted);font-size:13px}
+  .report small{display:block;margin-top:10px;color:var(--muted);font-size:12px}
 
   .media{position:relative;padding:0 0 40px 40px}
   .slides{position:relative;width:100%;height:clamp(420px,calc(100vh - 240px),580px);border-radius:16px;overflow:hidden;background:var(--green2)}
@@ -92,7 +96,7 @@
   .areas-eg{color:var(--muted)}
 
   /* ---------- sections ---------- */
-  section{padding:96px 0}
+  section{padding:96px 0;scroll-margin-top:80px}
   .head{max-width:640px;margin-bottom:48px}
   .head h2{font-size:46px}
   .head p{color:var(--muted);font-size:18px;margin-top:16px}
@@ -242,14 +246,20 @@
   .foot-brand svg{width:24px;height:24px}
 
   .float{position:fixed;right:20px;bottom:20px;z-index:10;background:#1f8a5b;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:14px 18px;border-radius:999px;display:flex;align-items:center;gap:8px;box-shadow:0 10px 30px -8px rgba(0,0,0,.35)}
+  .float{transition:opacity .2s,transform .2s}
+  .float.hide{opacity:0;transform:translateY(12px);pointer-events:none}
   .float svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2}
 
   @media (max-width:900px){
     body{font-size:16px}
-    .nav ul{display:none}
-    .nav{grid-template-columns:1fr auto;height:70px}
-      .brand-text small{display:none}
-    .hero{grid-template-columns:1fr;gap:44px;padding:48px 0 64px}
+    .nav{grid-template-columns:1fr auto;grid-template-areas:"brand cta" "links links";gap:0 16px;height:auto;padding-top:12px}
+    .brand{grid-area:brand}
+    .nav-cta{grid-area:cta}
+    .nav nav{grid-area:links;min-width:0}
+    .nav ul{justify-content:space-between;gap:0;overflow-x:auto;font-size:14px;margin:6px -6px 2px}
+    .nav ul a{padding:8px 6px;white-space:nowrap}
+    section{scroll-margin-top:104px}
+    .hero{grid-template-columns:1fr;gap:44px;padding-top:48px;padding-bottom:64px}
     .hero h1{font-size:44px}
     .media{padding:0}
     .slides{height:auto;aspect-ratio:4/3}
@@ -323,7 +333,7 @@
         <img class="slide" src="documents.jpg" alt="An Amanat agent handling documents at an office" onerror="this.remove()">
         <div class="dots" id="dots"></div>
       </div>
-      <div class="report" id="report" aria-live="polite">
+      <div class="report" id="report">
         <div class="report-head"><strong class="fade" id="rTitle">Parent visit</strong><span class="tag">Completed</span></div>
         <ul class="fade" id="rList">
           <li><span>For</span><b>Son in Manchester, UK</b></li>
@@ -331,6 +341,7 @@
           <li><span>Medicines</span><b class="tick">✓ Delivered</b></li>
           <li><span>Update</span><b class="tick">✓ Video sent</b></li>
         </ul>
+        <small>Example update</small>
       </div>
     </div>
   </div>
@@ -448,7 +459,7 @@
         
         <h3 class="plan-name">Pay per task</h3>
         <p class="plan-for">For one-off needs, whenever they come up.</p>
-        <div class="amount"><span>from</span><b>£15</b><span>per task</span></div>
+        <div class="amount"><span>from</span><b>£10</b><span>per task</span></div>
         <p class="plan-sub">Prices vary by service. See Services above.</p>
         <a class="btn btn-green" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20book%20a%20single%20task%20%28Pay%20per%20task%29.%0A%0AService%20needed%3A%20%0AArea%3A%20%0APreferred%20date%3A%20" target="_blank" rel="noopener">Book a task</a>
         <ul class="feat">
@@ -573,6 +584,12 @@
 <script>
   var h=document.getElementById('siteHeader');
   window.addEventListener('scroll',function(){h.classList.toggle('scrolled',window.scrollY>10)},{passive:true});
+  // Hide the floating Chat button once the closing WhatsApp button and footer are on screen
+  if('IntersectionObserver' in window){
+    var fl=document.querySelector('.float'),seen=new Set();
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?seen.add(e.target):seen.delete(e.target)});fl.classList.toggle('hide',seen.size>0)});
+    io.observe(document.querySelector('.closing'));io.observe(document.querySelector('footer'));
+  }
 </script>
 <script>
 (function(){
@@ -583,7 +600,10 @@
     'documents.jpg':['Document run',[['For','Son in Riyadh, KSA'],['Where','NADRA, Blue Area'],['Task','✓ Form submitted',1],['Receipt','✓ Sent on WhatsApp',1]]]
   };
   var box=document.getElementById('slides'),dots=document.getElementById('dots'),rep=document.getElementById('report'),
-      title=document.getElementById('rTitle'),list=document.getElementById('rList'),i=0,timer;
+      title=document.getElementById('rTitle'),list=document.getElementById('rList'),i=0,timer,paused=false,
+      media=box.parentNode;
+  media.addEventListener('mouseenter',function(){paused=true});
+  media.addEventListener('mouseleave',function(){paused=false});
   function slides(){return box.querySelectorAll('.slide')}
   function fill(src){var d=data[src.split('/').pop()];if(!d)return;title.textContent=d[0];
     list.innerHTML=d[1].map(function(r){return '<li><span>'+r[0]+'</span><b'+(r[2]?' class="tick"':'')+'>'+r[1]+'</b></li>'}).join('')}
@@ -595,7 +615,7 @@
     sl.forEach(function(e,k){var b=document.createElement('button');b.setAttribute('aria-label','Show photo '+(k+1));
       if(k===i)b.className='on';b.onclick=function(){show(k);start()};dots.appendChild(b)})}
   function start(){clearInterval(timer);if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-    timer=setInterval(function(){if(slides().length>1)show(i+1)},2000)}
+    timer=setInterval(function(){if(!paused&&slides().length>1)show(i+1)},5000)}
   window.addEventListener('load',function(){build();start()});
 })();
 </script>
