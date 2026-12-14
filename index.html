@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amanat — Plot checks, parent care and errands in Rawalpindi &amp; Islamabad</title>
+<meta name="description" content="For Pakistanis living abroad. A verified Amanat agent checks your plot, visits your parents, pays bills and handles paperwork in Rawalpindi and Islamabad, with photo and video proof on WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=Outfit:wght@500;600&family=Noto+Nastaliq+Urdu:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#0f3d2e; --green2:#17533f; --saffron:#f0a534; --saffron-d:#d88d1d;
+    --cream:#f8f4ec; --ink:#1b2a24; --muted:#56655d; --line:#e6dfd2;
+    --sage:#e3eee5; --sand:#f5e8d3; --sky:#e2ecf3; --blush:#f5e3dd;
+    --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;margin:0;line-height:1.1}
+  p{margin:0}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--saffron-d);margin-bottom:16px}
+  .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:16px;padding:16px 26px;border-radius:8px;transition:background .15s}
+  .btn-saffron{background:var(--saffron);color:var(--green)}
+  .btn-saffron:hover{background:#f6b956}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:#fff}
+  .btn-ghost:hover{border-color:#fff}
+  .btn-green{background:var(--green);color:#fff}
+  .btn-green:hover{background:var(--green2)}
+
+  /* ---------- hero ---------- */
+  .top{background:var(--green);color:#fff}
+  .site-header{position:sticky;top:0;z-index:20;background:#ffffff;border-bottom:1px solid var(--line);transition:box-shadow .2s}
+  .site-header.scrolled{box-shadow:0 10px 30px -16px rgba(15,61,46,.35)}
+  .nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;height:80px}
+  .brand{display:flex;align-items:center;gap:8px;text-decoration:none;justify-self:start}
+  .logo-mark{width:30px;height:30px;flex-shrink:0}
+  .brand-text{display:flex;flex-direction:column;line-height:1.1}
+  .brand-text b{font-family:"Outfit",var(--sans);font-weight:600;font-size:21px;letter-spacing:.18em;text-transform:uppercase;color:var(--green);line-height:1;padding-top:3px}
+  .brand-text small{font-size:12px;letter-spacing:.06em;color:var(--muted);margin-top:3px}
+  .nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;font-size:15px}
+  .nav ul a{display:block;padding:10px 14px;border-radius:8px;text-decoration:none;color:#3f4e47;font-weight:500;transition:background .15s,color .15s}
+  .nav ul a:hover{background:var(--sage);color:var(--green)}
+  .nav-cta{justify-self:end;padding:12px 20px;font-size:15px}
+  .nav-cta svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2.2}
+  .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center;padding:44px 0 56px}
+  .hero .eyebrow{color:var(--saffron)}
+  .hero h1{font-size:58px;color:#fff}
+  .hero h1 em{font-style:normal;color:var(--saffron)}
+  .hero .lead{font-size:19px;color:#c9d9d1;max-width:31em;margin-top:24px}
+  .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+
+  .report{background:#fff;color:var(--ink);border-radius:14px;padding:26px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+  .report-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+  .report-head strong{font-family:var(--serif);font-size:20px}
+  .tag{font-size:12px;font-weight:600;padding:5px 10px;border-radius:6px;background:var(--sage);color:var(--green2)}
+  .report ul{list-style:none;margin:0;padding:16px 0;display:grid;gap:12px}
+  .report li{display:flex;justify-content:space-between;gap:16px;font-size:15px}
+  .report li span{color:var(--muted)}
+  .report li b{font-weight:600;text-align:right}
+  .tick{color:#1f8a5b}
+  .thumbs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding-top:4px}
+  .thumbs div{aspect-ratio:1;border-radius:8px;background:var(--sage)}
+  .thumbs div:nth-child(2){background:var(--sand)}
+  .thumbs div:nth-child(3){background:var(--sky)}
+  .thumbs div:nth-child(4){background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600}
+  .report small{display:block;margin-top:14px;color:var(--muted);font-size:13px}
+
+  .media{position:relative;padding:0 0 40px 40px}
+  .slides{position:relative;width:100%;height:clamp(420px,calc(100vh - 240px),580px);border-radius:16px;overflow:hidden;background:var(--green2)}
+  .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;opacity:0;transition:opacity .9s ease}
+  .slide.on{opacity:1}
+  .dots{position:absolute;right:16px;top:16px;display:flex;gap:6px;z-index:2}
+  .dots button{width:8px;height:8px;padding:0;border:0;border-radius:999px;background:rgba(255,255,255,.55);cursor:pointer;transition:width .3s,background .3s}
+  .dots button.on{width:22px;background:#fff}
+  .report .fade{transition:opacity .35s}
+  .report.swap .fade{opacity:0}
+  .media .report{position:absolute;left:0;bottom:0;width:300px;padding:20px}
+  .media .report ul{padding:12px 0 0;gap:8px}
+  .media .report li{font-size:14px}
+  .media .report-head{padding-bottom:12px}
+  .media .report-head strong{font-size:18px}
+
+  .areas{background:#ffffff;border-bottom:1px solid var(--line)}
+  .areas .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding-top:24px;padding-bottom:24px;font-size:15px}
+  .areas svg{width:22px;height:22px;fill:none;stroke:var(--saffron-d);stroke-width:2;flex-shrink:0}
+  .areas b{color:var(--green);font-weight:600;font-size:17px}
+  .areas-eg{color:var(--muted)}
+
+  /* ---------- sections ---------- */
+  section{padding:96px 0}
+  .head{max-width:640px;margin-bottom:48px}
+  .head h2{font-size:46px}
+  .head p{color:var(--muted);font-size:18px;margin-top:16px}
+
+  .svc-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:20px}
+  .svc{grid-column:span 2;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px;display:flex;flex-direction:column;gap:16px;transition:transform .2s,box-shadow .2s,border-color .2s}
+  .svc:nth-child(4),.svc:nth-child(5){grid-column:span 3}
+  .svc:hover{transform:translateY(-4px);border-color:#d4cbb9;box-shadow:0 18px 40px -24px rgba(15,61,46,.35)}
+  .svc-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .svc-icon{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+  .svc-icon svg{width:26px;height:26px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .svc-pop{font-size:12px;font-weight:600;background:var(--saffron);color:var(--green);padding:5px 10px;border-radius:6px}
+  .svc h3{font-size:25px}
+  .svc>p{color:var(--muted);font-size:16px}
+  .svc ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+  .svc li{display:flex;gap:10px;font-size:15px;color:#33433b}
+  .svc li::before{content:"";flex:0 0 16px;height:16px;margin-top:4px;border-radius:50%;background:var(--sage) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317533f' stroke-width='3.2'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/10px no-repeat}
+  .svc-foot{margin-top:auto;padding-top:18px;border-top:1px dashed var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .svc-price{display:flex;flex-direction:column;line-height:1.2}
+  .svc-price b{font-family:var(--serif);font-size:24px;color:var(--green)}
+  .svc-price small{color:var(--muted);font-size:13px}
+  .svc-book{font-size:15px;font-weight:600;color:var(--green);text-decoration:none;padding:10px 14px;border-radius:8px;background:var(--sage);transition:background .15s}
+  .svc-book:hover{background:#d3e5d8}
+  .svc-note{margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--green);color:#fff;border-radius:16px;padding:22px 28px}
+  .svc-note p{color:#d2e0d9}
+  .svc-note b{color:#fff}
+
+  .how{background:#fff}
+  .how-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:center}
+  .timeline{list-style:none;margin:0;padding:0;display:grid;gap:0}
+  .tl{display:grid;grid-template-columns:56px 1fr;gap:20px;position:relative;padding-bottom:30px}
+  .tl:last-child{padding-bottom:0}
+  .tl:not(:last-child)::before{content:"";position:absolute;left:27px;top:58px;bottom:6px;width:2px;background:repeating-linear-gradient(180deg,#d9d1c1 0 6px,transparent 6px 12px)}
+  .tl-icon{width:56px;height:56px;border-radius:16px;background:var(--sage);display:flex;align-items:center;justify-content:center;position:relative}
+  .tl-icon svg{width:26px;height:26px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .tl-icon i{position:absolute;top:-8px;right:-8px;width:24px;height:24px;border-radius:50%;background:var(--saffron);color:var(--green);font-style:normal;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid #fff}
+  .tl h3{font-size:23px;margin:4px 0 6px}
+  .tl p{color:var(--muted);font-size:16px}
+  .tl .who{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--saffron-d);margin-bottom:2px}
+  .how-cta{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:18px}
+  .how-cta span{color:var(--muted);font-size:15px}
+
+  .phone{justify-self:center;width:100%;max-width:340px;background:#111;border-radius:38px;padding:10px;box-shadow:0 40px 80px -30px rgba(15,61,46,.45)}
+  .phone-in{background:#efe7dc;border-radius:30px;overflow:hidden}
+  .chat-head{background:var(--green);color:#fff;display:flex;align-items:center;gap:10px;padding:18px 16px 14px}
+  .chat-head .av{width:36px;height:36px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+  .chat-head .av svg{width:22px;height:22px}
+  .chat-head b{display:block;font-size:15px}
+  .chat-head small{font-size:12px;color:#b9cdc3}
+  .chat{padding:16px 12px 18px;display:flex;flex-direction:column;gap:8px;font-size:13.5px;line-height:1.45}
+  .bub{max-width:82%;padding:8px 11px;border-radius:12px;box-shadow:0 1px 1px rgba(0,0,0,.06)}
+  .bub small{display:block;text-align:right;font-size:10.5px;color:#7a857f;margin-top:2px}
+  .me{align-self:flex-end;background:#d9fdd3;border-top-right-radius:4px}
+  .them{align-self:flex-start;background:#fff;border-top-left-radius:4px}
+  .media-bub{padding:5px}
+  .vid{width:200px;height:120px;border-radius:9px;background:linear-gradient(135deg,#8fae8f,#5d7f67);position:relative;display:flex;align-items:flex-end;padding:8px;color:#fff;font-size:12px}
+  .vid::after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:0;height:0;border-left:16px solid rgba(255,255,255,.95);border-top:10px solid transparent;border-bottom:10px solid transparent}
+  .chat-note{text-align:center;font-size:12px;color:var(--muted);margin-top:14px}
+
+  .plans-sec{background:linear-gradient(#f8f4ec,#f8f4ec)}
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+  .plan{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:34px 30px;display:flex;flex-direction:column;gap:6px}
+  .plan-name{font-family:var(--serif);font-size:26px;font-weight:600}
+  .plan-for{color:var(--muted);font-size:15px;min-height:48px}
+  .amount{display:flex;align-items:baseline;gap:6px;margin:18px 0 4px}
+  .amount b{font-family:var(--serif);font-size:52px;font-weight:600;line-height:1}
+  .amount span{color:var(--muted);font-size:15px}
+  .plan-sub{font-size:14px;color:var(--muted);margin-bottom:20px}
+  .plan .btn{justify-content:center;width:100%}
+  .feat{list-style:none;margin:24px 0 0;padding:22px 0 0;border-top:1px solid var(--line);display:grid;gap:13px}
+  .feat li{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;color:#33433b}
+  .feat li b{font-weight:600;color:var(--green);white-space:nowrap}
+  .feat .yes,.feat .no{width:22px;height:22px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center}
+  .feat .yes{background:var(--sage)}
+  .feat .yes::after{content:"";width:11px;height:11px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317533f' stroke-width='3.4'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat}
+  .feat .no{background:#f1ede5}
+  .feat .no::after{content:"";width:9px;height:2px;background:#b7afa0;border-radius:2px}
+  .feat li.off{color:#a39c90}
+  .plan.featured{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 30px 60px -30px rgba(15,61,46,.6);transform:translateY(-12px)}
+  .plan.featured .plan-for,.plan.featured .amount span,.plan.featured .plan-sub{color:#b9cdc3}
+  .plan.featured .feat{border-top-color:rgba(255,255,255,.15)}
+  .plan.featured .feat li{color:#e2ece7}
+  .plan.featured .feat li b{color:var(--saffron)}
+  .plan.featured .feat .yes{background:rgba(255,255,255,.14)}
+  .plan.featured .feat .yes::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0a534' stroke-width='3.4'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
+  .plan.featured .feat .no{background:rgba(255,255,255,.08)}
+  .plan.featured .feat li.off{color:#7f9a8e}
+  .plan.premium{border:2px solid var(--saffron)}
+  .badge{position:absolute;top:-13px;left:30px;background:var(--saffron);color:var(--green);font-size:12px;font-weight:700;letter-spacing:.04em;padding:6px 12px;border-radius:999px}
+  .plan.premium .badge{background:var(--green);color:#fff}
+  .plans-foot{margin-top:32px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;font-size:14px;color:var(--muted)}
+  .plans-foot span::before{content:"✓";color:#1f8a5b;font-weight:700;margin-right:6px}
+  .note{margin-top:20px;font-size:14px;color:var(--muted)}
+
+  .trust{background:var(--green);color:#fff;position:relative;overflow:hidden}
+  .trust-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:64px;align-items:start}
+  .trust .eyebrow{color:var(--saffron)}
+  .trust h2{font-size:44px;color:#fff}
+  .word{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin:26px 0 8px}
+  .word .ur{font-family:"Noto Nastaliq Urdu",serif;font-size:44px;line-height:1.6;color:var(--saffron)}
+  .word .def{color:#b9cdc3;font-size:15px;font-style:italic}
+  .trust-lead{color:#d2e0d9;font-size:17px;max-width:30em}
+  .agent{margin-top:34px;background:#fff;color:var(--ink);border-radius:18px;padding:22px;display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:center;max-width:420px;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+  .agent-av{width:64px;height:64px;border-radius:16px;background:var(--sage);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:26px;font-weight:600;color:var(--green)}
+  .agent b{display:block;font-size:17px}
+  .agent small{color:var(--muted);font-size:13px}
+  .agent-chips{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:8px;padding-top:14px;border-top:1px solid var(--line)}
+  .agent-chips span{font-size:12.5px;font-weight:600;color:var(--green2);background:var(--sage);padding:6px 10px;border-radius:999px}
+  .agent-chips span::before{content:"✓ "}
+  .agent-note{font-size:13px;color:#9fb9ad;margin-top:12px}
+  .promises{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .pr{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:10px;transition:background .2s}
+  .pr:hover{background:rgba(255,255,255,.1)}
+  .pr-icon{width:46px;height:46px;border-radius:12px;background:var(--saffron);display:flex;align-items:center;justify-content:center}
+  .pr-icon svg{width:22px;height:22px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .pr h3{font-size:21px;margin-top:6px}
+  .pr p{color:#c9d9d1;font-size:15px}
+  .pr-wide{grid-column:1 / -1;flex-direction:row;align-items:center;gap:18px}
+  .pr-wide div{display:flex;flex-direction:column;gap:4px}
+  .pr-wide h3{margin-top:0}
+
+  .faq-sec{background:#fff}
+  .faq-grid{display:grid;grid-template-columns:1fr 1.7fr;gap:80px;align-items:start}
+  .faq-side{position:sticky;top:120px}
+  .faq-side h2{font-size:44px}
+  .faq-side p{color:var(--muted);margin-top:16px}
+  .faq-side a{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-weight:600;color:var(--green);text-decoration:none;border-bottom:1.5px solid var(--saffron);padding-bottom:3px}
+  .faq{border-top:1px solid var(--line)}
+  details{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:26px 0;font-family:var(--serif);font-size:21px;font-weight:500;color:var(--ink);transition:color .15s}
+  summary:hover{color:var(--green)}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"";flex:0 0 34px;height:34px;border:1px solid var(--line);border-radius:50%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230f3d2e' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .25s,background-color .25s,border-color .25s}
+  details[open] summary::after{transform:rotate(45deg);background-color:var(--sage);border-color:var(--sage)}
+  details p{color:var(--muted);padding:0 60px 26px 0;margin:0;max-width:40em;animation:faqIn .25s ease}
+  @keyframes faqIn{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+  .closing{background:var(--saffron);padding:80px 0}
+  .closing .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:28px}
+  .closing h2{font-size:44px;color:var(--green);max-width:15em}
+  .closing p{color:#5a3d0c;margin-top:10px;font-size:18px}
+
+  footer{background:var(--green);color:#b9cdc3;font-size:15px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:36px;padding-bottom:40px}
+  footer a{color:#fff;text-decoration:none}
+  .foot-brand{display:flex;align-items:center;gap:10px}
+  .foot-brand svg{width:24px;height:24px}
+
+  .float{position:fixed;right:20px;bottom:20px;z-index:10;background:#1f8a5b;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:14px 18px;border-radius:999px;display:flex;align-items:center;gap:8px;box-shadow:0 10px 30px -8px rgba(0,0,0,.35)}
+  .float svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2}
+
+  @media (max-width:900px){
+    body{font-size:16px}
+    .nav ul{display:none}
+    .nav{grid-template-columns:1fr auto;height:70px}
+      .brand-text small{display:none}
+    .hero{grid-template-columns:1fr;gap:44px;padding:48px 0 64px}
+    .hero h1{font-size:44px}
+    .media{padding:0}
+    .slides{height:auto;aspect-ratio:4/3}
+    .media .report{position:static;width:auto;margin:-48px 16px 0;position:relative}
+    section{padding:64px 0}
+    .head h2{font-size:34px}
+    .plans{grid-template-columns:1fr;gap:28px}
+    .plan.featured{transform:none}
+    .svc-grid{grid-template-columns:1fr}
+    .svc,.svc:nth-child(4),.svc:nth-child(5){grid-column:auto}
+    .how-grid{grid-template-columns:1fr;gap:48px}
+    .trust-grid{grid-template-columns:1fr;gap:44px}
+    .faq-grid{grid-template-columns:1fr;gap:28px}
+    .faq-side{position:static}
+    .faq-side h2{font-size:34px}
+    summary{font-size:19px;padding:22px 0}
+    details p{padding-right:0}
+    .trust h2{font-size:34px}
+    .closing h2{font-size:34px}
+  }
+  @media (max-width:520px){
+    .promises{grid-template-columns:1fr}
+    .pr-wide{flex-direction:column;align-items:flex-start}
+    .svc,.plan{padding:24px}
+    .nav-cta{padding:10px 14px}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="Amanat home">
+      <svg class="logo-mark" viewBox="6 6 36 36" aria-hidden="true"><path d="M9 40 24 9l15 31" fill="none" stroke="#0f3d2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="30" r="4.2" fill="#f0a534"/></svg>
+      <span class="brand-text"><b>Amanat</b></span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#plans">Plans</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-green nav-cta" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>
+      WhatsApp us
+    </a>
+  </div>
+</header>
+
+<div class="top">
+
+
+  <div class="wrap hero">
+    <div>
+      <span class="eyebrow">For Pakistanis living abroad</span>
+      <h1>We go there, so you don't have to <em>fly home.</em></h1>
+      <p class="lead">Your plot checked, your parents visited, your bills paid, your papers collected and your gifts delivered in Rawalpindi and Islamabad. One trusted person on the ground, and a video for every visit.</p>
+      <div class="actions">
+        <a class="btn btn-saffron" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%20live%20abroad%20and%20need%20help%20with%20something%20in%20Rawalpindi%20/%20Islamabad.%20Can%20you%20guide%20me%3F" target="_blank" rel="noopener">Message us on WhatsApp</a>
+        <a class="btn btn-ghost" href="#plans">See plans &amp; prices</a>
+      </div>
+    </div>
+
+    <div class="media">
+      <div class="slides" id="slides">
+        <img class="slide on" src="parents.jpg" alt="An elderly Pakistani couple smiling together at home">
+        <img class="slide" src="plot.jpg" alt="An Amanat agent checking a residential plot" onerror="this.remove()">
+        <img class="slide" src="gift.jpg" alt="An Amanat agent delivering a gift to an elderly mother" onerror="this.remove()">
+        <img class="slide" src="documents.jpg" alt="An Amanat agent handling documents at an office" onerror="this.remove()">
+        <div class="dots" id="dots"></div>
+      </div>
+      <div class="report" id="report" aria-live="polite">
+        <div class="report-head"><strong class="fade" id="rTitle">Parent visit</strong><span class="tag">Completed</span></div>
+        <ul class="fade" id="rList">
+          <li><span>For</span><b>Son in Manchester, UK</b></li>
+          <li><span>Where</span><b>F-10, Islamabad</b></li>
+          <li><span>Medicines</span><b class="tick">✓ Delivered</b></li>
+          <li><span>Update</span><b class="tick">✓ Video sent</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="areas">
+  <div class="wrap">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+    <b>We cover Rawalpindi &amp; Islamabad</b>
+    <span class="areas-eg">including DHA, Bahria Town, B-17, Gulberg Greens, Saddar, Satellite Town and all CDA sectors</span>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Services</span>
+      <h2>What we can do for you</h2>
+      <p>Pick a service, tap book, and we'll confirm the price and time on WhatsApp. Every task comes with photo and video proof.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <div class="svc-top"><span class="svc-icon" style="background:var(--sage)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-6 7 6v11"/><path d="M10 21v-6h4v6"/></svg></span><span class="svc-pop">Most booked</span></div>
+        <h3>Plot &amp; house checks</h3>
+        <p>Know exactly what is happening on your property.</p>
+        <ul><li>Boundary walls and gate checked</li><li>Encroachment and damage noted</li><li>Full walk-around video</li></ul>
+        <div class="svc-foot"><span class="svc-price"><small>From</small><b>£25 / $30</b><small>per visit</small></span><a class="svc-book" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20book%20a%20Plot%20/%20House%20check.%0A%0ASociety%20/%20sector%3A%20%0APlot%20or%20house%20no%3A%20%0APreferred%20date%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Book on WhatsApp →</a></div>
+      </article>
+      <article class="svc">
+        <div class="svc-top"><span class="svc-icon" style="background:var(--blush)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></span></div>
+        <h3>Parent visits</h3>
+        <p>A caring visit from a familiar face.</p>
+        <ul><li>Check-in and a chat with your parents</li><li>Medicines and groceries delivered</li><li>Rides to doctor appointments</li></ul>
+        <div class="svc-foot"><span class="svc-price"><small>From</small><b>£20 / $25</b><small>per visit</small></span><a class="svc-book" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20book%20a%20Parent%20visit.%0A%0AArea%3A%20%0AWhat%27s%20needed%20%28check-in%20/%20medicines%20/%20doctor%20visit%29%3A%20%0APreferred%20date%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Book on WhatsApp →</a></div>
+      </article>
+      <article class="svc">
+        <div class="svc-top"><span class="svc-icon" style="background:var(--sand)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span></div>
+        <h3>Bills &amp; property tax</h3>
+        <p>Never miss a due date again.</p>
+        <ul><li>Electricity, gas and water</li><li>Property tax and society dues</li><li>Receipts sent every month</li></ul>
+        <div class="svc-foot"><span class="svc-price"><small>From</small><b>£10 / $12</b><small>per month</small></span><a class="svc-book" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20set%20up%20Bill%20payments.%0A%0ABills%20%28electricity%20/%20gas%20/%20water%20/%20property%20tax%29%3A%20%0AArea%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Book on WhatsApp →</a></div>
+      </article>
+      <article class="svc">
+        <div class="svc-top"><span class="svc-icon" style="background:var(--sky)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span></div>
+        <h3>Documents &amp; errands</h3>
+        <p>Paperwork done without flying home.</p>
+        <ul><li>NADRA and passport office</li><li>Society and CDA offices</li><li>Courier pickups and drop-offs</li></ul>
+        <div class="svc-foot"><span class="svc-price"><small>From</small><b>£30 / $38</b><small>per task</small></span><a class="svc-book" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%20need%20help%20with%20Documents%20/%20errands.%0A%0AOffice%20%28NADRA%20/%20passport%20/%20society%20/%20other%29%3A%20%0AWhat%27s%20needed%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Book on WhatsApp →</a></div>
+      </article>
+      <article class="svc">
+        <div class="svc-top"><span class="svc-icon" style="background:#ece6f3"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="1.5"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-1.5-3-5-4-5.5-1.8C6 9 9.5 9 12 9zM12 9c1.5-3 5-4 5.5-1.8C18 9 14.5 9 12 9z"/></svg></span></div>
+        <h3>Gift sending</h3>
+        <p>Be part of their special day, from anywhere.</p>
+        <ul><li>Mithai, cake, flowers or Eid gifts</li><li>Hand-delivered to your family</li><li>Video of them opening the door</li></ul>
+        <div class="svc-foot"><span class="svc-price"><small>From</small><b>£15 / $18</b><small>delivery, plus the gift</small></span><a class="svc-book" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20send%20a%20Gift%20to%20my%20family.%0A%0AGift%20%28mithai%20/%20cake%20/%20flowers%20/%20other%29%3A%20%0AArea%3A%20%0ADelivery%20date%3A%20%0AOccasion%3A%20" target="_blank" rel="noopener">Book on WhatsApp →</a></div>
+      </article>
+    </div>
+    <div class="svc-note">
+      <p><b>Need something not listed?</b> Tell us what you need in Rawalpindi or Islamabad and we'll tell you if we can help.</p>
+      <a class="btn btn-saffron" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%20need%20help%20with%20something%20that%20isn%27t%20listed%20on%20your%20website%3A%0A%0A" target="_blank" rel="noopener">Ask us</a>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="how">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">How it works</span>
+      <h2>Four simple steps, all on WhatsApp</h2>
+      <p>No app, no forms, no account. If you can send a WhatsApp message, you can use Amanat.</p>
+    </div>
+    <div class="how-grid">
+      <div>
+        <ol class="timeline">
+      <li class="tl"><span class="tl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg><i>1</i></span><div><span class="who">You</span><h3>Message us on WhatsApp</h3><p>Tell us the service, the address and when you need it.</p></div></li>
+      <li class="tl"><span class="tl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></svg><i>2</i></span><div><span class="who">You</span><h3>Agree the price and pay</h3><p>We reply with a fixed price. Pay from abroad in £, $ or AED. Nothing starts before you agree.</p></div></li>
+      <li class="tl"><span class="tl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><i>3</i></span><div><span class="who">We</span><h3>Your agent does the task</h3><p>A verified agent from Rawalpindi or Islamabad goes to the address.</p></div></li>
+      <li class="tl"><span class="tl-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 10l5-3v10l-5-3z"/><rect x="3" y="6" width="12" height="12" rx="2"/></svg><i>4</i></span><div><span class="who">We</span><h3>You get proof on your phone</h3><p>Photos and video with time and location, plus a short written update.</p></div></li>
+        </ol>
+        <div class="how-cta">
+          <a class="btn btn-green" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20get%20started.%0A%0AService%20needed%3A%20%0AArea%3A%20%0APreferred%20date%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Start on WhatsApp</a>
+          <span>Most replies within an hour</span>
+        </div>
+      </div>
+      <div>
+        <div class="phone" aria-label="Example WhatsApp conversation with Amanat">
+          <div class="phone-in">
+            <div class="chat-head"><span class="av"><svg viewBox="6 6 36 36" aria-hidden="true"><path d="M9 40 24 9l15 31" fill="none" stroke="#0f3d2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="30" r="4.2" fill="#f0a534"/></svg></span><span><b>Amanat</b><small>online</small></span></div>
+            <div class="chat">
+              <div class="bub me">Salam! Can you check my plot in DHA Phase 2, Street 5?<small>10:02</small></div>
+              <div class="bub them">Walaikum salam! A plot check is £25. Is tomorrow at 11am OK? Here's your payment link.<small>10:04</small></div>
+              <div class="bub me">Paid. Thank you!<small>10:06</small></div>
+              <div class="bub them">Bilal from our team is at your plot now.<small>11:03</small></div>
+              <div class="bub them media-bub"><div class="vid">Plot video · 1:24</div></div>
+              <div class="bub them">All done. Walls are intact and there's no encroachment. 12 photos sent.<small>11:20</small></div>
+            </div>
+          </div>
+        </div>
+        <p class="chat-note">Example conversation</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="plans" class="plans-sec">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Plans</span>
+      <h2>Pay once, or let us look after it every month</h2>
+      <p>Start with a single task. When you're happy, switch to a monthly plan and save.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        
+        <h3 class="plan-name">Pay per task</h3>
+        <p class="plan-for">For one-off needs, whenever they come up.</p>
+        <div class="amount"><span>from</span><b>£15</b><span>per task</span></div>
+        <p class="plan-sub">Prices vary by service. See Services above.</p>
+        <a class="btn btn-green" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20book%20a%20single%20task%20%28Pay%20per%20task%29.%0A%0AService%20needed%3A%20%0AArea%3A%20%0APreferred%20date%3A%20" target="_blank" rel="noopener">Book a task</a>
+        <ul class="feat">
+            <li>Book any service on demand<span class="yes" aria-label="Included"></span></li>
+            <li>Photo &amp; video proof<span class="yes" aria-label="Included"></span></li>
+            <li class="off">Parent visits each month<span class="no" aria-label="Not included"></span></li>
+            <li class="off">Plot or house checks each month<span class="no" aria-label="Not included"></span></li>
+            <li class="off">All household bills paid<span class="no" aria-label="Not included"></span></li>
+            <li class="off">Discount on extra tasks<span class="no" aria-label="Not included"></span></li>
+            <li class="off">One dedicated family agent<span class="no" aria-label="Not included"></span></li>
+            <li class="off">Priority same-day bookings<span class="no" aria-label="Not included"></span></li>
+        </ul>
+      </div>
+      <div class="plan featured">
+        <span class="badge">Most popular</span>
+        <h3 class="plan-name">Monthly plan</h3>
+        <p class="plan-for">For regular peace of mind, with one visit and bills covered.</p>
+        <div class="amount"><b>£39</b><span>/ month</span></div>
+        <p class="plan-sub">Subscription. Cancel anytime.</p>
+        <a class="btn btn-saffron" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27m%20interested%20in%20the%20Monthly%20plan%20%28%C2%A339/month%29.%20Please%20tell%20me%20how%20to%20start.%0A%0AMy%20parents%20/%20property%20are%20in%20%28area%29%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Start monthly plan</a>
+        <ul class="feat">
+            <li>Book any service on demand<span class="yes" aria-label="Included"></span></li>
+            <li>Photo &amp; video proof<span class="yes" aria-label="Included"></span></li>
+            <li>Parent visits each month<b>1</b></li>
+            <li>Plot or house checks each month<b>1</b></li>
+            <li>All household bills paid<span class="yes" aria-label="Included"></span></li>
+            <li>Discount on extra tasks<b>10%</b></li>
+            <li class="off">One dedicated family agent<span class="no" aria-label="Not included"></span></li>
+            <li class="off">Priority same-day bookings<span class="no" aria-label="Not included"></span></li>
+        </ul>
+      </div>
+      <div class="plan premium">
+        <span class="badge">Best value</span>
+        <h3 class="plan-name">Family plan</h3>
+        <p class="plan-for">For full care of parents and property, with your own agent.</p>
+        <div class="amount"><b>£79</b><span>/ month</span></div>
+        <p class="plan-sub">Subscription. Cancel anytime.</p>
+        <a class="btn btn-green" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27m%20interested%20in%20the%20Family%20plan%20%28%C2%A379/month%29.%20Please%20tell%20me%20how%20to%20start.%0A%0AMy%20parents%20/%20property%20are%20in%20%28area%29%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Start family plan</a>
+        <ul class="feat">
+            <li>Book any service on demand<span class="yes" aria-label="Included"></span></li>
+            <li>Photo &amp; video proof<span class="yes" aria-label="Included"></span></li>
+            <li>Parent visits each month<b>2</b></li>
+            <li>Plot or house checks each month<b>1</b></li>
+            <li>All household bills paid<span class="yes" aria-label="Included"></span></li>
+            <li>Discount on extra tasks<b>15%</b></li>
+            <li>One dedicated family agent<span class="yes" aria-label="Included"></span></li>
+            <li>Priority same-day bookings<span class="yes" aria-label="Included"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="plans-foot"><span>Pay in £, $ or AED</span><span>No contract, cancel anytime</span><span>Full refund if a task isn't done</span></div>
+    <p class="note" style="text-align:center">Introductory prices.</p>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap trust-grid">
+    <div>
+      <span class="eyebrow">Why families trust us</span>
+      <h2>Amanat means something left in your care</h2>
+      <div class="word"><span class="ur" lang="ur" dir="rtl">امانت</span><span class="def">a trust, something given into someone's safekeeping</span></div>
+      <p class="trust-lead">Your parents, your home and your money are the most important things you leave behind. We treat every task as an amanat, and we built the service around proving it.</p>
+      <div class="agent" aria-label="Example agent profile">
+        <span class="agent-av">B</span>
+        <div><b>Bilal Ahmed</b><small>Field agent · Islamabad · Example</small></div>
+        <div class="agent-chips"><span>CNIC verified</span><span>Trained by Amanat</span></div>
+      </div>
+      <p class="agent-note">You get your agent's name and photo before the first visit.</p>
+    </div>
+    <div class="promises">
+        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M15 10h3M15 13h3"/></svg></span><h3>Verified &amp; trained agents</h3><p>Every agent is CNIC verified and trained by us before they visit your family or property.</p></div>
+        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 10l5-3v10l-5-3z"/><rect x="3" y="6" width="12" height="12" rx="2"/></svg></span><h3>Proof, every time</h3><p>Photos and video with the time and location. No proof, no charge.</p></div>
+        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-3.6 3.8-5.5 7-5.5s6 1.9 7 5.5"/></svg></span><h3>One familiar face</h3><p>Your parents deal with the same agent, not a new stranger each time.</p></div>
+        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><h3>Money-back promise</h3><p>If we can't complete a task, you get a full refund.</p></div>
+        <div class="pr pr-wide"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span><div><h3>A receipt for every rupee</h3><p>When we pay bills or buy something for your family, you get the receipt on WhatsApp.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq-sec">
+  <div class="wrap faq-grid">
+    <div class="faq-side">
+      <span class="eyebrow">Questions</span>
+      <h2>What families usually ask</h2>
+      <p>Can't find your answer? We reply on WhatsApp, usually within the hour.</p>
+      <a href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%20have%20a%20question%20that%20isn%27t%20answered%20on%20your%20website%3A%0A%0A" target="_blank" rel="noopener">Ask us on WhatsApp →</a>
+    </div>
+    <div class="faq">
+        <details name="faq"><summary>Which areas do you cover?</summary><p>All of Rawalpindi and Islamabad, including DHA, Bahria Town, B-17, Gulberg Greens, Saddar, Satellite Town and every CDA sector.</p></details>
+        <details name="faq"><summary>How quickly can you visit?</summary><p>Most visits happen within two working days of booking. Urgent visits can often be arranged the same day.</p></details>
+        <details name="faq"><summary>Who are your agents?</summary><p>Local people from the twin cities. Every agent is CNIC verified and trained by us, and you get their name and photo before the first visit.</p></details>
+        <details name="faq"><summary>How do I pay from the UK or the Gulf?</summary><p>Once the price is agreed, we send you a secure payment link in pounds, dollars or dirhams.</p></details>
+        <details name="faq"><summary>My parents don't use a smartphone. Is that a problem?</summary><p>Not at all. Your parents don't need to do anything. We coordinate everything with you, and the agent simply visits them.</p></details>
+        <details name="faq"><summary>Can I cancel a monthly plan?</summary><p>Yes, anytime. There is no contract. Your plan runs until the end of the month you have paid for.</p></details>
+        <details name="faq"><summary>Do you handle property transfers or court cases?</summary><p>No. We do checks, visits, payments, gifts and paperwork runs. For legal work we can recommend a lawyer.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <div>
+      <h2>Can't be there this month? We can.</h2>
+      <p>Message us and we'll reply with a price and a visit time.</p>
+    </div>
+    <a class="btn btn-green" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%20can%27t%20be%20there%20this%20month%20and%20need%20your%20help%20in%20Rawalpindi%20/%20Islamabad.%0A%0AWhat%20I%20need%3A%20" target="_blank" rel="noopener">WhatsApp +92 321 9554651</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span class="foot-brand"><svg viewBox="6 6 36 36" aria-hidden="true"><path d="M9 40 24 9l15 31" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="30" r="4.2" fill="#f0a534"/></svg>© 2026 Amanat · Rawalpindi &amp; Islamabad</span>
+    <span><a href="mailto:aizazmalik650@gmail.com">aizazmalik650@gmail.com</a> · <a href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20get%20in%20touch%20with%20you.">+92 321 9554651</a> · amanatpak.com</span>
+  </div>
+</footer>
+
+<a class="float" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%20have%20a%20quick%20question%3A%0A%0A" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>
+  Chat
+</a>
+
+<script>
+  var h=document.getElementById('siteHeader');
+  window.addEventListener('scroll',function(){h.classList.toggle('scrolled',window.scrollY>10)},{passive:true});
+</script>
+<script>
+(function(){
+  var data={
+    'parents.jpg':['Parent visit',[['For','Son in Manchester, UK'],['Where','F-10, Islamabad'],['Medicines','✓ Delivered',1],['Update','✓ Video sent',1]]],
+    'plot.jpg':['Plot check',[['For','Owner in Dubai, UAE'],['Where','Bahria Town, Phase 8'],['Boundary','✓ Intact',1],['Encroachment','✓ None found',1]]],
+    'gift.jpg':['Gift delivery',[['For','Daughter in Toronto'],['Where','Satellite Town, Rawalpindi'],['Gift','✓ Mithai & flowers',1],['Update','✓ Doorstep video',1]]],
+    'documents.jpg':['Document run',[['For','Son in Riyadh, KSA'],['Where','NADRA, Blue Area'],['Task','✓ Form submitted',1],['Receipt','✓ Sent on WhatsApp',1]]]
+  };
+  var box=document.getElementById('slides'),dots=document.getElementById('dots'),rep=document.getElementById('report'),
+      title=document.getElementById('rTitle'),list=document.getElementById('rList'),i=0,timer;
+  function slides(){return box.querySelectorAll('.slide')}
+  function fill(src){var d=data[src.split('/').pop()];if(!d)return;title.textContent=d[0];
+    list.innerHTML=d[1].map(function(r){return '<li><span>'+r[0]+'</span><b'+(r[2]?' class="tick"':'')+'>'+r[1]+'</b></li>'}).join('')}
+  function show(n){var sl=slides();if(!sl.length)return;i=(n+sl.length)%sl.length;
+    sl.forEach(function(e,k){e.classList.toggle('on',k===i)});
+    dots.querySelectorAll('button').forEach(function(b,k){b.classList.toggle('on',k===i)});
+    rep.classList.add('swap');setTimeout(function(){fill(sl[i].getAttribute('src'));rep.classList.remove('swap')},350)}
+  function build(){var sl=slides();dots.innerHTML='';if(sl.length<2)return;
+    sl.forEach(function(e,k){var b=document.createElement('button');b.setAttribute('aria-label','Show photo '+(k+1));
+      if(k===i)b.className='on';b.onclick=function(){show(k);start()};dots.appendChild(b)})}
+  function start(){clearInterval(timer);if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    timer=setInterval(function(){if(slides().length>1)show(i+1)},2000)}
+  window.addEventListener('load',function(){build();start()});
+})();
+</script>
+</body>
+</html>
