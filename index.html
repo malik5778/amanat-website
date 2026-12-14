@@ -10,30 +10,40 @@
 <meta property="og:title" content="Amanat: we go there, so you don't have to fly home">
 <meta property="og:description" content="Plot checks, parent visits, bill payments, paperwork and gift delivery in Rawalpindi and Islamabad, with photo and video proof on WhatsApp.">
 <meta property="og:url" content="https://amanatpak.com/">
-<meta property="og:image" content="https://amanatpak.com/parents.jpg">
-<meta property="og:image:alt" content="An elderly Pakistani couple smiling together at home">
+<meta property="og:image" content="https://amanatpak.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Amanat: we go there, so you don't have to fly home. Plot checks, parent visits, bills and paperwork in Rawalpindi and Islamabad.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@500&text=%D8%A7%D9%85%D8%A7%D9%86%D8%AA&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+  /* fonts are self-hosted (SIL Open Font License, see fonts/LICENSE.txt) */
+  @font-face{font-family:'Fraunces';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/fraunces-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/inter-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:'Outfit';font-style:normal;font-weight:500 600;font-display:swap;src:url(fonts/outfit-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:'Noto Nastaliq Urdu';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/noto-nastaliq-urdu.woff2) format('woff2');unicode-range:U+0627,U+062A,U+0645-0646}
   :root{
-    --green:#0f3d2e; --green2:#17533f; --saffron:#f0a534; --saffron-d:#d88d1d;
+    --green:#0f3d2e; --green2:#17533f; --saffron:#f0a534; --saffron-d:#d88d1d; --amber-text:#9c5c06;
     --cream:#f8f4ec; --ink:#1b2a24; --muted:#56655d; --line:#e6dfd2;
     --sage:#e3eee5; --sand:#f5e8d3; --sky:#e2ecf3; --blush:#f5e3dd;
     --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
   a{color:inherit}
   h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;margin:0;line-height:1.1}
   h1,h2{text-wrap:balance}
   p{margin:0}
   .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
-  .eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--saffron-d);margin-bottom:16px}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--amber-text);margin-bottom:16px}
   .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:16px;padding:16px 26px;border-radius:8px;transition:background .15s}
   .btn-saffron{background:var(--saffron);color:var(--green)}
   .btn-saffron:hover{background:#f6b956}
@@ -58,6 +68,7 @@
   .nav-cta svg{width:18px;height:18px;fill:none;stroke:#fff;stroke-width:2.2}
   .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center;padding-top:44px;padding-bottom:56px}
   .hero .eyebrow{color:var(--saffron)}
+  .hero-tag svg{display:none}
   .hero h1{font-size:58px;color:#fff}
   .hero h1 em{font-style:normal;color:var(--saffron)}
   .hero .lead{font-size:19px;color:#c9d9d1;max-width:31em;margin-top:24px}
@@ -71,16 +82,18 @@
   .report li{display:flex;justify-content:space-between;gap:16px;font-size:15px}
   .report li span{color:var(--muted)}
   .report li b{font-weight:600;text-align:right}
-  .tick{color:#1f8a5b}
+  .tick{color:#187650}
   .report small{display:block;margin-top:10px;color:var(--muted);font-size:12px}
 
   .media{position:relative;padding:0 0 40px 40px}
   .slides{position:relative;width:100%;height:clamp(420px,calc(100vh - 240px),580px);border-radius:16px;overflow:hidden;background:var(--green2)}
   .slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;opacity:0;transition:opacity .9s ease}
   .slide.on{opacity:1}
-  .dots{position:absolute;right:16px;top:16px;display:flex;gap:6px;z-index:2}
-  .dots button{width:8px;height:8px;padding:0;border:0;border-radius:999px;background:rgba(255,255,255,.55);cursor:pointer;transition:width .3s,background .3s}
-  .dots button.on{width:22px;background:#fff}
+  .dots{position:absolute;right:8px;top:8px;display:flex;z-index:2}
+  .dots button{position:relative;width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer;transition:width .3s}
+  .dots button::before{content:"";position:absolute;inset:8px;border-radius:999px;background:rgba(255,255,255,.55);transition:background .3s}
+  .dots button.on{width:38px}
+  .dots button.on::before{background:#fff}
   .report .fade{transition:opacity .35s}
   .report.swap .fade{opacity:0}
   .media .report{position:absolute;left:0;bottom:0;width:300px;padding:20px}
@@ -94,6 +107,44 @@
   .areas svg{width:22px;height:22px;fill:none;stroke:var(--saffron-d);stroke-width:2;flex-shrink:0}
   .areas b{color:var(--green);font-weight:600;font-size:17px}
   .areas-eg{color:var(--muted)}
+
+  /* ---------- quick booking ---------- */
+  .book{background:#fff;border-bottom:1px solid var(--line)}
+  .book-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+  .bk-form{display:grid;gap:28px}
+  .bk-form fieldset{border:0;margin:0;padding:0;min-width:0}
+  .bk-form legend,.bk-label{display:flex;align-items:center;gap:10px;padding:0;margin-bottom:12px;font-weight:600;font-size:16px;color:var(--ink)}
+  .bk-form legend small,.bk-label small{font-weight:400;font-size:13px;color:var(--muted)}
+  .bk-num{flex:0 0 26px;height:26px;border-radius:50%;background:var(--saffron);color:var(--green);font-size:13px;font-weight:700;display:inline-flex;align-items:center;justify-content:center}
+  .opts{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:10px}
+  .opt{position:relative;display:block}
+  .opt input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+  .opt span{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);font-size:15px;font-weight:500;text-align:center;line-height:1.25;transition:border-color .15s,background .15s,color .15s}
+  .opts.tiles .opt span{flex-direction:column;min-height:96px;padding:14px 6px 12px;gap:8px;font-size:14px}
+  .opt svg{width:26px;height:26px;fill:none;stroke:var(--green);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .opt .s{display:none}
+  .opt input:checked+span{background:var(--sage);border-color:var(--green);color:var(--green);font-weight:600;box-shadow:inset 0 0 0 1px var(--green)}
+  .opt input:focus-visible+span{outline:2px solid var(--saffron);outline-offset:2px}
+  @media (hover:hover){.opt:hover span{border-color:#cdc2ad}}
+  .bk-two{display:grid;grid-template-columns:1fr;gap:12px}
+  .bk-input{width:100%;height:50px;padding:0 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--cream);font:16px var(--sans);color:var(--ink);transition:border-color .15s}
+  .bk-input:focus{outline:none;border-color:var(--green);background:#fff}
+  .bk-input::placeholder{color:#97a29b}
+  .bk-date{display:none;margin-top:12px}
+  .bk-date.show{display:block}
+  .bk-form.need .bk-svc legend{color:#b3261e}
+  .bk-form.need .bk-svc .opt span{border-color:#e9b4ae}
+  .bk-preview{position:sticky;top:104px;background:#efe7dc;border-radius:22px;padding:22px;box-shadow:0 30px 60px -36px rgba(15,61,46,.45)}
+  .bk-prev-head{display:flex;align-items:center;gap:10px;margin-bottom:14px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+  .bk-prev-head svg{width:18px;height:18px;fill:none;stroke:var(--green2);stroke-width:2}
+  .bk-bubble{background:#d9fdd3;border-radius:14px;border-top-right-radius:4px;padding:12px 14px 8px;font-size:15px;line-height:1.5;white-space:pre-wrap;color:#1b2a24;box-shadow:0 1px 1px rgba(0,0,0,.06);min-height:120px}
+  .bk-bubble small{display:block;text-align:right;font-size:11px;color:#56655d;margin-top:4px}
+  .bk-bubble .ph{color:#56655d;font-style:italic}
+  .bk-send{width:100%;justify-content:center;margin-top:16px;background:#1f8a5b;color:#fff;font-size:16px}
+  .bk-send:hover{background:#18744c}
+  .bk-send svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:2.2}
+  .bk-send.off{background:#9bb5a8;cursor:not-allowed}
+  .bk-note{margin-top:12px;font-size:13px;color:var(--muted);text-align:center}
 
   /* ---------- sections ---------- */
   section{padding:96px 0;scroll-margin-top:80px}
@@ -135,7 +186,7 @@
   .tl-icon i{position:absolute;top:-8px;right:-8px;width:24px;height:24px;border-radius:50%;background:var(--saffron);color:var(--green);font-style:normal;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;border:2px solid #fff}
   .tl h3{font-size:23px;margin:4px 0 6px}
   .tl p{color:var(--muted);font-size:16px}
-  .tl .who{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--saffron-d);margin-bottom:2px}
+  .tl .who{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--amber-text);margin-bottom:2px}
   .how-cta{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:18px}
   .how-cta span{color:var(--muted);font-size:15px}
 
@@ -148,7 +199,7 @@
   .chat-head small{font-size:12px;color:#b9cdc3}
   .chat{padding:16px 12px 18px;display:flex;flex-direction:column;gap:8px;font-size:13.5px;line-height:1.45}
   .bub{max-width:82%;padding:8px 11px;border-radius:12px;box-shadow:0 1px 1px rgba(0,0,0,.06)}
-  .bub small{display:block;text-align:right;font-size:10.5px;color:#7a857f;margin-top:2px}
+  .bub small{display:block;text-align:right;font-size:10.5px;color:#56655d;margin-top:2px}
   .me{align-self:flex-end;background:#d9fdd3;border-top-right-radius:4px}
   .them{align-self:flex-start;background:#fff;border-top-left-radius:4px}
   .media-bub{padding:5px}
@@ -174,7 +225,7 @@
   .feat .yes::after{content:"";width:11px;height:11px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2317533f' stroke-width='3.4'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat}
   .feat .no{background:#f1ede5}
   .feat .no::after{content:"";width:9px;height:2px;background:#b7afa0;border-radius:2px}
-  .feat li.off{color:#a39c90}
+  .feat li.off{color:#7a7468}
   .plan.featured{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 30px 60px -30px rgba(15,61,46,.6);transform:translateY(-12px)}
   .plan.featured .plan-for,.plan.featured .amount span,.plan.featured .plan-sub{color:#b9cdc3}
   .plan.featured .feat{border-top-color:rgba(255,255,255,.15)}
@@ -183,7 +234,7 @@
   .plan.featured .feat .yes{background:rgba(255,255,255,.14)}
   .plan.featured .feat .yes::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0a534' stroke-width='3.4'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E")}
   .plan.featured .feat .no{background:rgba(255,255,255,.08)}
-  .plan.featured .feat li.off{color:#7f9a8e}
+  .plan.featured .feat li.off{color:#9db5aa}
   .plan.premium{border:2px solid var(--saffron)}
   .badge{position:absolute;top:-13px;left:30px;background:var(--saffron);color:var(--green);font-size:12px;font-weight:700;letter-spacing:.04em;padding:6px 12px;border-radius:999px}
   .plan.premium .badge{background:var(--green);color:#fff}
@@ -198,7 +249,7 @@
   .rule-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
   .rule-icon{width:52px;height:52px;border-radius:14px;background:var(--sage);display:flex;align-items:center;justify-content:center}
   .rule-icon svg{width:26px;height:26px;stroke:var(--green);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .rule-tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--saffron-d)}
+  .rule-tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--amber-text)}
   .rule h3{font-size:28px}
   .rule>p{color:var(--muted);font-size:16px}
   .rule ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
@@ -237,8 +288,8 @@
   .pr-icon svg{width:22px;height:22px;stroke:var(--green);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
   .pr h3{font-size:21px;margin-top:6px}
   .pr p{color:#c9d9d1;font-size:15px}
+  .pr>div{display:flex;flex-direction:column;gap:6px}
   .pr-wide{grid-column:1 / -1;flex-direction:row;align-items:center;gap:18px}
-  .pr-wide div{display:flex;flex-direction:column;gap:4px}
   .pr-wide h3{margin-top:0}
 
   .faq-sec{background:#fff}
@@ -264,7 +315,7 @@
 
   footer{background:var(--green);color:#b9cdc3;font-size:15px}
   footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding-top:36px;padding-bottom:40px}
-  footer a{color:#fff;text-decoration:none}
+  footer a{color:#fff;text-decoration:none;display:inline-block;padding:6px 0}
   .foot-brand{display:flex;align-items:center;gap:10px}
   .foot-brand svg{width:24px;height:24px}
 
@@ -273,27 +324,84 @@
   .float.hide{opacity:0;transform:translateY(12px);pointer-events:none}
   .float svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2}
 
+  /* ---------- touch & small screens ---------- */
+  .menu-btn,.m-only,.car-tabs{display:none}
+  .btn:active,.svc-book:active,.rule:active,.float:active,.car-tabs button:active{transform:scale(.97)}
+  @media (hover:none){
+    .svc:hover,.rule:hover{transform:none;box-shadow:none}
+    .svc:hover{border-color:var(--line)}
+  }
+
   @media (max-width:900px){
     body{font-size:16px}
-    .nav{grid-template-columns:1fr auto;grid-template-areas:"brand cta" "links links";gap:0 16px;height:auto;padding-top:12px}
-    .brand{grid-area:brand}
-    .nav-cta{grid-area:cta}
-    .nav nav{grid-area:links;min-width:0}
-    .nav ul{justify-content:space-between;gap:0;overflow-x:auto;font-size:14px;margin:6px -6px 2px}
-    .nav ul a{padding:8px 6px;white-space:nowrap}
-    section{scroll-margin-top:104px}
-    .hero{grid-template-columns:1fr;gap:44px;padding-top:48px;padding-bottom:64px}
-    .hero h1{font-size:44px}
+    /* compact header with a menu */
+    .nav{grid-template-columns:1fr auto auto;gap:0 10px;height:68px}
+    .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;padding:0;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer}
+    .menu-btn svg{width:20px;height:20px;fill:none;stroke:var(--green);stroke-width:2;stroke-linecap:round}
+    .nav-cta{height:42px;padding:0 14px 0 12px;gap:7px;border-radius:12px;font-size:14px;font-weight:600;box-shadow:0 4px 12px -6px rgba(15,61,46,.5)}
+    .nav-cta svg{width:16px;height:16px;stroke-width:2.2}
+    .menu-btn .x,.site-header.open .menu-btn .bars{display:none}
+    .site-header.open .menu-btn .x{display:block}
+    .nav nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 24px 30px -24px rgba(15,61,46,.4)}
+    .site-header.open .nav nav{display:block}
+    .nav ul{flex-direction:column;gap:0;padding:6px 20px 14px;font-size:17px}
+    .nav ul a{padding:15px 6px;border-radius:0;border-bottom:1px solid #f0ebe1;color:var(--ink)}
+    .nav ul li:last-child a{border-bottom:0}
+    .nav ul .m-only a{font-size:15px;color:var(--muted);padding:12px 6px}
+    .m-only{display:block}
+    section{scroll-margin-top:76px}
+    /* hero */
+    .hero{grid-template-columns:1fr;gap:40px;padding-top:40px;padding-bottom:56px}
+    .hero h1{font-size:42px}
+    .hero .hero-tag{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;padding:7px 14px 7px 10px;border-radius:999px;background:rgba(240,165,52,.12);border:1px solid rgba(240,165,52,.38);color:#f6c372;font-size:13.5px;font-weight:600;letter-spacing:.01em;text-transform:none;line-height:1.2}
+    .hero-tag svg{display:block;width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+    .hero .lead{font-size:17px;margin-top:18px}
+    .actions{margin-top:28px}
     .media{padding:0}
-    .slides{height:auto;aspect-ratio:4/3}
+    .slides{height:auto;aspect-ratio:4/3;touch-action:pan-y}
     .media .report{position:static;width:auto;margin:-48px 16px 0;position:relative}
-    section{padding:64px 0}
+    section{padding:56px 0}
+    .head{margin-bottom:28px}
     .head h2{font-size:34px}
-    .plans{grid-template-columns:1fr;gap:28px}
+    .head p{font-size:16.5px}
+    /* swipeable services and plans */
+    .car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -28px;padding:6px 28px 24px;scroll-padding:0 28px;scrollbar-width:none;position:relative;overscroll-behavior-x:contain}
+    .car::-webkit-scrollbar{display:none}
+    .car>*{flex:0 0 min(84%,360px);scroll-snap-align:center}
+    .plans.car{padding-top:22px}
     .plan.featured{transform:none}
-    .svc-grid{grid-template-columns:1fr}
-    .svc,.svc:nth-child(4),.svc:nth-child(5){grid-column:auto}
-    .how-grid{grid-template-columns:1fr;gap:48px}
+    .svc-note{margin-top:8px}
+    /* one-row segmented control above each swipe row */
+    .car-tabs{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:4px;position:relative;padding:4px;margin:0 0 14px;background:#fff;border:1px solid var(--line);border-radius:999px;box-shadow:0 1px 2px rgba(15,61,46,.05)}
+    .car-tabs button{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:44px;padding:8px 4px;border:0;border-radius:999px;background:transparent;font:600 14.5px var(--sans);color:var(--muted);white-space:nowrap;cursor:pointer;transition:color .25s}
+    .car-tabs button.on{color:#fff}
+    .car-tabs.icons{border-radius:18px}
+    .car-tabs.icons button{border-radius:14px;padding:9px 2px 7px;font-size:12px;letter-spacing:.01em}
+    .car-tabs button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .car-tabs button:not(.on) svg{stroke:var(--green)}
+    .car-ind{position:absolute;z-index:0;top:4px;bottom:4px;left:0;width:0;border-radius:999px;background:var(--green);box-shadow:0 6px 14px -8px rgba(15,61,46,.7);transition:transform .32s cubic-bezier(.3,.7,.3,1),width .32s cubic-bezier(.3,.7,.3,1)}
+    .car-tabs.icons .car-ind{border-radius:14px}
+    .car-hint{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:-10px;font-size:13px;color:var(--muted)}
+    .book-grid{grid-template-columns:1fr;gap:28px}
+    .bk-form{gap:24px}
+    .bk-preview{position:static;padding:16px;border-radius:18px}
+    .opts{gap:8px}
+    .opts.tiles .opt span{min-height:78px;padding:12px 2px 10px;gap:6px;font-size:12.5px}
+    .opts.tiles .opt svg{width:24px;height:24px}
+    .opt span{min-height:46px;padding:8px 6px;font-size:14px}
+    .opt .f{display:none}
+    .opt .s{display:inline}
+    .how-grid{grid-template-columns:1fr;gap:40px}
+    .tl{grid-template-columns:48px 1fr;gap:16px;padding-bottom:22px}
+    .tl-icon{width:48px;height:48px;border-radius:14px}
+    .tl-icon svg{width:22px;height:22px}
+    .tl:not(:last-child)::before{left:23px;top:52px}
+    .tl h3{font-size:20px;margin:2px 0 4px}
+    .tl p{font-size:15px}
+    .how-cta{margin-top:28px}
+    .how-cta .btn{flex:1 1 100%;justify-content:center}
+    .how-cta span{width:100%;text-align:center}
+    .phone{max-width:290px}
     .trust-grid{grid-template-columns:1fr;gap:44px}
     .rules-grid{grid-template-columns:1fr}
     .rule h3{font-size:24px}
@@ -306,10 +414,20 @@
     .closing h2{font-size:34px}
   }
   @media (max-width:520px){
-    .promises{grid-template-columns:1fr}
-    .pr-wide{flex-direction:column;align-items:flex-start}
+    .brand-text b{font-size:18px;letter-spacing:.14em}
+    .nav-cta .us{display:none}
+    .actions .btn{flex:1 1 100%;justify-content:center}
+    .promises{grid-template-columns:1fr;gap:12px}
+    .pr,.pr-wide{flex-direction:row;align-items:flex-start;gap:14px;padding:18px}
+    .pr-icon{flex-shrink:0}
+    .pr h3{margin-top:0;font-size:19px}
+    .pr p{font-size:14.5px}
     .svc,.plan,.rule{padding:24px}
-    .nav-cta{padding:10px 14px}
+  }
+  @media (max-width:400px){
+    .wrap{padding-left:20px;padding-right:20px}
+    .car{margin:0 -20px;padding-left:20px;padding-right:20px;scroll-padding:0 20px}
+    .hero h1{font-size:38px}
   }
 </style>
 </head>
@@ -321,18 +439,24 @@
       <svg class="logo-mark" viewBox="6 6 36 36" aria-hidden="true"><path d="M9 40 24 9l15 31" fill="none" stroke="#0f3d2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="30" r="4.2" fill="#f0a534"/></svg>
       <span class="brand-text"><b>Amanat</b></span>
     </a>
-    <nav aria-label="Main">
+    <nav aria-label="Main" id="mainNav">
       <ul>
         <li><a href="#services">Services</a></li>
         <li><a href="#how">How it works</a></li>
         <li><a href="#plans">Plans</a></li>
         <li><a href="#faq">Questions</a></li>
+        <li class="m-only"><a href="terms.html">Terms</a></li>
+        <li class="m-only"><a href="refund.html">Refund policy</a></li>
       </ul>
     </nav>
     <a class="btn btn-green nav-cta" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>
-      WhatsApp us
+      <span>WhatsApp<span class="us"> us</span></span>
     </a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
   </div>
 </header>
 
@@ -341,7 +465,7 @@
 
   <div class="wrap hero">
     <div>
-      <span class="eyebrow">For Pakistanis living abroad</span>
+      <span class="eyebrow hero-tag"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>For Pakistanis living abroad</span>
       <h1>We go there, so you don't have to <em>fly home.</em></h1>
       <p class="lead">Your plot checked, your parents visited, your bills paid, your papers collected and your gifts delivered in Rawalpindi and Islamabad. One trusted person on the ground, and a video for every visit.</p>
       <div class="actions">
@@ -352,10 +476,10 @@
 
     <div class="media">
       <div class="slides" id="slides">
-        <img class="slide on" src="parents.jpg" alt="An elderly Pakistani couple smiling together at home">
-        <img class="slide" src="plot.jpg" alt="An Amanat agent checking a residential plot" onerror="this.remove()">
-        <img class="slide" src="gift.jpg" alt="An Amanat agent delivering a gift to an elderly mother" onerror="this.remove()">
-        <img class="slide" src="documents.jpg" alt="An Amanat agent handling documents at an office" onerror="this.remove()">
+        <img class="slide on" src="parents.webp" srcset="parents-600.webp 600w, parents.webp 900w" sizes="(max-width:900px) calc(100vw - 40px), 460px" width="900" height="1200" fetchpriority="high" alt="An elderly Pakistani couple smiling together at home">
+        <img class="slide" data-src="plot.webp" data-srcset="plot-600.webp 600w, plot.webp 900w" sizes="(max-width:900px) calc(100vw - 40px), 460px" width="900" height="1200" alt="An Amanat agent checking a residential plot" onerror="this.remove()">
+        <img class="slide" data-src="gift.webp" data-srcset="gift-600.webp 600w, gift.webp 900w" sizes="(max-width:900px) calc(100vw - 40px), 460px" width="900" height="1200" alt="An Amanat agent delivering a gift to an elderly mother" onerror="this.remove()">
+        <img class="slide" data-src="documents.webp" data-srcset="documents-600.webp 600w, documents.webp 900w" sizes="(max-width:900px) calc(100vw - 40px), 460px" width="900" height="1200" alt="An Amanat agent handling documents at an office" onerror="this.remove()">
         <div class="dots" id="dots"></div>
       </div>
       <div class="report" id="report">
@@ -381,6 +505,68 @@
   </div>
 </div>
 
+<section id="book" class="book">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Quick booking</span>
+      <h2>Book in 30 seconds</h2>
+      <p>Tap what you need. We'll open WhatsApp with your message ready, so you don't have to type it.</p>
+    </div>
+    <div class="book-grid">
+      <form class="bk-form" id="bkForm" novalidate>
+        <fieldset class="bk-svc">
+          <legend><span class="bk-num">1</span>What do you need?</legend>
+          <div class="opts tiles">
+            <label class="opt"><input type="radio" name="svc" value="Plot / house check"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-6 7 6v11"/><path d="M10 21v-6h4v6"/></svg><b class="f">Plot check</b><b class="s">Plot</b></span></label>
+            <label class="opt"><input type="radio" name="svc" value="Parent visit"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg><b class="f">Parent visit</b><b class="s">Parents</b></span></label>
+            <label class="opt"><input type="radio" name="svc" value="Bill payments"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg><b class="f">Bills</b><b class="s">Bills</b></span></label>
+            <label class="opt"><input type="radio" name="svc" value="Documents / errands"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg><b class="f">Documents</b><b class="s">Papers</b></span></label>
+            <label class="opt"><input type="radio" name="svc" value="Gift delivery"><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="1.5"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-1.5-3-5-4-5.5-1.8C6 9 9.5 9 12 9zM12 9c1.5-3 5-4 5.5-1.8C18 9 14.5 9 12 9z"/></svg><b class="f">Gift</b><b class="s">Gift</b></span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="bk-num">2</span>Where?</legend>
+          <div class="bk-two">
+            <div class="opts">
+              <label class="opt"><input type="radio" name="city" value="Rawalpindi"><span>Rawalpindi</span></label>
+              <label class="opt"><input type="radio" name="city" value="Islamabad"><span>Islamabad</span></label>
+            </div>
+            <input class="bk-input" type="text" name="area" maxlength="80" autocomplete="off" placeholder="Area, e.g. DHA Phase 2 (optional)" aria-label="Area or society (optional)">
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend><span class="bk-num">3</span>When?</legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="when" value="As soon as possible"><span><b class="f">As soon as possible</b><b class="s">Urgent</b></span></label>
+            <label class="opt"><input type="radio" name="when" value="This week"><span>This week</span></label>
+            <label class="opt"><input type="radio" name="when" value="date"><span>Pick a date</span></label>
+          </div>
+          <input class="bk-input bk-date" type="date" name="date" aria-label="Preferred date">
+        </fieldset>
+        <fieldset>
+          <legend><span class="bk-num">4</span>You live in <small>(optional)</small></legend>
+          <div class="opts">
+            <label class="opt"><input type="radio" name="from" value="the UK"><span>UK</span></label>
+            <label class="opt"><input type="radio" name="from" value="the USA"><span>USA</span></label>
+            <label class="opt"><input type="radio" name="from" value="the UAE"><span>UAE</span></label>
+            <label class="opt"><input type="radio" name="from" value="Saudi Arabia"><span>Saudi</span></label>
+            <label class="opt"><input type="radio" name="from" value="another country"><span>Other</span></label>
+          </div>
+        </fieldset>
+      </form>
+      <div class="bk-preview" aria-live="polite">
+        <div class="bk-prev-head"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>Your WhatsApp message</div>
+        <div class="bk-bubble" id="bkMsg"></div>
+        <a class="btn bk-send off" id="bkSend" href="https://wa.me/923219554651" target="_blank" rel="noopener" aria-disabled="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>
+          <span id="bkSendText">Choose a service first</span>
+        </a>
+        <p class="bk-note">Opens WhatsApp. Nothing is sent until you press send there.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="services">
   <div class="wrap">
     <div class="head">
@@ -388,36 +574,36 @@
       <h2>What we can do for you</h2>
       <p>Pick a service, tap book, and we'll confirm the price and time on WhatsApp. Every task comes with photo and video proof.</p>
     </div>
-    <div class="svc-grid">
-      <article class="svc">
+    <div class="svc-grid car" data-car="services">
+      <article class="svc" data-short="Plot">
         <div class="svc-top"><span class="svc-icon" style="background:var(--sage)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-6 7 6v11"/><path d="M10 21v-6h4v6"/></svg></span><span class="svc-pop">Most booked</span></div>
         <h3>Plot &amp; house checks</h3>
         <p>Know exactly what is happening on your property.</p>
         <ul><li>Boundary walls and gate checked</li><li>Encroachment and damage noted</li><li>Full walk-around video</li></ul>
         <div class="svc-foot"><span class="svc-price"><small>From</small><b>£25 / $30</b><small>per visit</small></span><a class="svc-book" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20book%20a%20Plot%20/%20House%20check.%0A%0ASociety%20/%20sector%3A%20%0APlot%20or%20house%20no%3A%20%0APreferred%20date%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Book on WhatsApp →</a></div>
       </article>
-      <article class="svc">
+      <article class="svc" data-short="Parents">
         <div class="svc-top"><span class="svc-icon" style="background:var(--blush)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></span></div>
         <h3>Parent visits</h3>
         <p>A caring visit from a familiar face.</p>
         <ul><li>Check-in and a chat with your parents</li><li>Medicines and groceries delivered</li><li>Rides to doctor appointments</li></ul>
         <div class="svc-foot"><span class="svc-price"><small>From</small><b>£20 / $25</b><small>per visit</small></span><a class="svc-book" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20book%20a%20Parent%20visit.%0A%0AArea%3A%20%0AWhat%27s%20needed%20%28check-in%20/%20medicines%20/%20doctor%20visit%29%3A%20%0APreferred%20date%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Book on WhatsApp →</a></div>
       </article>
-      <article class="svc">
+      <article class="svc" data-short="Bills">
         <div class="svc-top"><span class="svc-icon" style="background:var(--sand)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h4"/></svg></span></div>
         <h3>Bills &amp; property tax</h3>
         <p>Never miss a due date again.</p>
         <ul><li>Electricity, gas and water</li><li>Property tax and society dues</li><li>Receipts sent every month</li></ul>
         <div class="svc-foot"><span class="svc-price"><small>From</small><b>£10 / $12</b><small>per month</small></span><a class="svc-book" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20set%20up%20Bill%20payments.%0A%0ABills%20%28electricity%20/%20gas%20/%20water%20/%20property%20tax%29%3A%20%0AArea%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Book on WhatsApp →</a></div>
       </article>
-      <article class="svc">
+      <article class="svc" data-short="Papers">
         <div class="svc-top"><span class="svc-icon" style="background:var(--sky)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></span></div>
         <h3>Documents &amp; errands</h3>
         <p>Paperwork done without flying home.</p>
         <ul><li>NADRA and passport office</li><li>Society and CDA offices</li><li>Courier pickups and drop-offs</li></ul>
         <div class="svc-foot"><span class="svc-price"><small>From</small><b>£30 / $38</b><small>per task</small></span><a class="svc-book" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%20need%20help%20with%20Documents%20/%20errands.%0A%0AOffice%20%28NADRA%20/%20passport%20/%20society%20/%20other%29%3A%20%0AWhat%27s%20needed%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Book on WhatsApp →</a></div>
       </article>
-      <article class="svc">
+      <article class="svc" data-short="Gifts">
         <div class="svc-top"><span class="svc-icon" style="background:#ece6f3"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="1.5"/><path d="M3 13h18M12 9v12"/><path d="M12 9c-1.5-3-5-4-5.5-1.8C6 9 9.5 9 12 9zM12 9c1.5-3 5-4 5.5-1.8C18 9 14.5 9 12 9z"/></svg></span></div>
         <h3>Gift sending</h3>
         <p>Be part of their special day, from anywhere.</p>
@@ -479,8 +665,8 @@
       <h2>Pay once, or let us look after it every month</h2>
       <p>Start with a single task. When you're happy, switch to a monthly plan and save.</p>
     </div>
-    <div class="plans">
-      <div class="plan">
+    <div class="plans car" data-car="plans">
+      <div class="plan" data-short="Per task">
         
         <h3 class="plan-name">Pay per task</h3>
         <p class="plan-for">For one-off needs, whenever they come up.</p>
@@ -488,17 +674,17 @@
         <p class="plan-sub">Prices vary by service. See Services above.</p>
         <a class="btn btn-green" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27d%20like%20to%20book%20a%20single%20task%20%28Pay%20per%20task%29.%0A%0AService%20needed%3A%20%0AArea%3A%20%0APreferred%20date%3A%20" target="_blank" rel="noopener">Book a task</a>
         <ul class="feat">
-            <li>Book any service on demand<span class="yes" aria-label="Included"></span></li>
-            <li>Photo &amp; video proof<span class="yes" aria-label="Included"></span></li>
-            <li class="off">Parent visits each month<span class="no" aria-label="Not included"></span></li>
-            <li class="off">Plot or house checks each month<span class="no" aria-label="Not included"></span></li>
-            <li class="off">Household bills paid for you<span class="no" aria-label="Not included"></span></li>
-            <li class="off">Discount on extra tasks<span class="no" aria-label="Not included"></span></li>
-            <li class="off">One dedicated family agent<span class="no" aria-label="Not included"></span></li>
-            <li class="off">Priority same-day bookings<span class="no" aria-label="Not included"></span></li>
+            <li>Book any service on demand<span class="yes" role="img" aria-label="Included"></span></li>
+            <li>Photo &amp; video proof<span class="yes" role="img" aria-label="Included"></span></li>
+            <li class="off">Parent visits each month<span class="no" role="img" aria-label="Not included"></span></li>
+            <li class="off">Plot or house checks each month<span class="no" role="img" aria-label="Not included"></span></li>
+            <li class="off">Household bills paid for you<span class="no" role="img" aria-label="Not included"></span></li>
+            <li class="off">Discount on extra tasks<span class="no" role="img" aria-label="Not included"></span></li>
+            <li class="off">One dedicated family agent<span class="no" role="img" aria-label="Not included"></span></li>
+            <li class="off">Priority same-day bookings<span class="no" role="img" aria-label="Not included"></span></li>
         </ul>
       </div>
-      <div class="plan featured">
+      <div class="plan featured" data-short="Monthly">
         <span class="badge">Most popular</span>
         <h3 class="plan-name">Monthly plan</h3>
         <p class="plan-for">For regular peace of mind, with one visit and bills covered.</p>
@@ -506,17 +692,17 @@
         <p class="plan-sub">Subscription. Cancel anytime.</p>
         <a class="btn btn-saffron" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27m%20interested%20in%20the%20Monthly%20plan%20%28%C2%A339/month%29.%20Please%20tell%20me%20how%20to%20start.%0A%0AMy%20parents%20/%20property%20are%20in%20%28area%29%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Start monthly plan</a>
         <ul class="feat">
-            <li>Book any service on demand<span class="yes" aria-label="Included"></span></li>
-            <li>Photo &amp; video proof<span class="yes" aria-label="Included"></span></li>
+            <li>Book any service on demand<span class="yes" role="img" aria-label="Included"></span></li>
+            <li>Photo &amp; video proof<span class="yes" role="img" aria-label="Included"></span></li>
             <li>Parent visits each month<b>1</b></li>
             <li>Plot or house checks each month<b>1</b></li>
-            <li>Household bills paid for you<span class="yes" aria-label="Included"></span></li>
+            <li>Household bills paid for you<span class="yes" role="img" aria-label="Included"></span></li>
             <li>Discount on extra tasks<b>10%</b></li>
-            <li class="off">One dedicated family agent<span class="no" aria-label="Not included"></span></li>
-            <li class="off">Priority same-day bookings<span class="no" aria-label="Not included"></span></li>
+            <li class="off">One dedicated family agent<span class="no" role="img" aria-label="Not included"></span></li>
+            <li class="off">Priority same-day bookings<span class="no" role="img" aria-label="Not included"></span></li>
         </ul>
       </div>
-      <div class="plan premium">
+      <div class="plan premium" data-short="Family">
         <span class="badge">Best value</span>
         <h3 class="plan-name">Family plan</h3>
         <p class="plan-for">For full care of parents and property, with your own agent.</p>
@@ -524,14 +710,14 @@
         <p class="plan-sub">Subscription. Cancel anytime.</p>
         <a class="btn btn-green" href="https://wa.me/923219554651?text=Assalam%20o%20Alaikum%20Amanat%20team%2C%0AI%27m%20interested%20in%20the%20Family%20plan%20%28%C2%A379/month%29.%20Please%20tell%20me%20how%20to%20start.%0A%0AMy%20parents%20/%20property%20are%20in%20%28area%29%3A%20%0AI%20live%20in%3A%20" target="_blank" rel="noopener">Start family plan</a>
         <ul class="feat">
-            <li>Book any service on demand<span class="yes" aria-label="Included"></span></li>
-            <li>Photo &amp; video proof<span class="yes" aria-label="Included"></span></li>
+            <li>Book any service on demand<span class="yes" role="img" aria-label="Included"></span></li>
+            <li>Photo &amp; video proof<span class="yes" role="img" aria-label="Included"></span></li>
             <li>Parent visits each month<b>2</b></li>
             <li>Plot or house checks each month<b>1</b></li>
-            <li>Household bills paid for you<span class="yes" aria-label="Included"></span></li>
+            <li>Household bills paid for you<span class="yes" role="img" aria-label="Included"></span></li>
             <li>Discount on extra tasks<b>15%</b></li>
-            <li>One dedicated family agent<span class="yes" aria-label="Included"></span></li>
-            <li>Priority same-day bookings<span class="yes" aria-label="Included"></span></li>
+            <li>One dedicated family agent<span class="yes" role="img" aria-label="Included"></span></li>
+            <li>Priority same-day bookings<span class="yes" role="img" aria-label="Included"></span></li>
         </ul>
       </div>
     </div>
@@ -591,10 +777,10 @@
       <p class="agent-note">You get your agent's name and photo before the first visit.</p>
     </div>
     <div class="promises">
-        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M15 10h3M15 13h3"/></svg></span><h3>Verified &amp; trained agents</h3><p>Every agent is CNIC verified and trained by us before they visit your family or property.</p></div>
-        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 10l5-3v10l-5-3z"/><rect x="3" y="6" width="12" height="12" rx="2"/></svg></span><h3>Proof, every time</h3><p>Photos and video with the time and location. No proof, no charge.</p></div>
-        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-3.6 3.8-5.5 7-5.5s6 1.9 7 5.5"/></svg></span><h3>One familiar face</h3><p>Your parents deal with the same agent, not a new stranger each time.</p></div>
-        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><h3>Money-back promise</h3><p>If we can't complete a task, you get a full refund. <a href="refund.html" style="color:var(--saffron)">Refund policy →</a></p></div>
+        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.8 16c.6-1.6 1.8-2.4 3.2-2.4s2.6.8 3.2 2.4M15 10h3M15 13h3"/></svg></span><div><h3>Verified &amp; trained agents</h3><p>Every agent is CNIC verified and trained by us before they visit your family or property.</p></div></div>
+        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 10l5-3v10l-5-3z"/><rect x="3" y="6" width="12" height="12" rx="2"/></svg></span><div><h3>Proof, every time</h3><p>Photos and video with the time and location. No proof, no charge.</p></div></div>
+        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1-3.6 3.8-5.5 7-5.5s6 1.9 7 5.5"/></svg></span><div><h3>One familiar face</h3><p>Your parents deal with the same agent, not a new stranger each time.</p></div></div>
+        <div class="pr"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span><div><h3>Money-back promise</h3><p>If we can't complete a task, you get a full refund. <a href="refund.html" style="color:var(--saffron)">Refund policy →</a></p></div></div>
         <div class="pr pr-wide"><span class="pr-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6"/></svg></span><div><h3>A receipt for every rupee</h3><p>When we pay bills or buy something for your family, you get the receipt on WhatsApp.</p></div></div>
     </div>
   </div>
@@ -652,15 +838,17 @@
     var fl=document.querySelector('.float'),seen=new Set();
     var io=new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?seen.add(e.target):seen.delete(e.target)});fl.classList.toggle('hide',seen.size>0)});
     io.observe(document.querySelector('.closing'));io.observe(document.querySelector('footer'));
+    io.observe(document.querySelector('.hero .actions')); // hero already has a WhatsApp button
+    io.observe(document.getElementById('bkSend'));        // so does the booking card
   }
 </script>
 <script>
 (function(){
   var data={
-    'parents.jpg':['Parent visit',[['For','Son in Manchester, UK'],['Where','F-10, Islamabad'],['Medicines','✓ Delivered',1],['Update','✓ Video sent',1]]],
-    'plot.jpg':['Plot check',[['For','Owner in Dubai, UAE'],['Where','Bahria Town, Phase 8'],['Boundary','✓ Intact',1],['Encroachment','✓ None found',1]]],
-    'gift.jpg':['Gift delivery',[['For','Daughter in Toronto'],['Where','Satellite Town, Rawalpindi'],['Gift','✓ Mithai & flowers',1],['Update','✓ Doorstep video',1]]],
-    'documents.jpg':['Document run',[['For','Son in Riyadh, KSA'],['Where','NADRA, Blue Area'],['Task','✓ Form submitted',1],['Receipt','✓ Sent on WhatsApp',1]]]
+    'parents.webp':['Parent visit',[['For','Son in Manchester, UK'],['Where','F-10, Islamabad'],['Medicines','✓ Delivered',1],['Update','✓ Video sent',1]]],
+    'plot.webp':['Plot check',[['For','Owner in Dubai, UAE'],['Where','Bahria Town, Phase 8'],['Boundary','✓ Intact',1],['Encroachment','✓ None found',1]]],
+    'gift.webp':['Gift delivery',[['For','Daughter in Toronto'],['Where','Satellite Town, Rawalpindi'],['Gift','✓ Mithai & flowers',1],['Update','✓ Doorstep video',1]]],
+    'documents.webp':['Document run',[['For','Son in Riyadh, KSA'],['Where','NADRA, Blue Area'],['Task','✓ Form submitted',1],['Receipt','✓ Sent on WhatsApp',1]]]
   };
   var box=document.getElementById('slides'),dots=document.getElementById('dots'),rep=document.getElementById('report'),
       title=document.getElementById('rTitle'),list=document.getElementById('rList'),i=0,timer,paused=false,
@@ -679,7 +867,85 @@
       if(k===i)b.className='on';b.onclick=function(){show(k);start()};dots.appendChild(b)})}
   function start(){clearInterval(timer);if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
     timer=setInterval(function(){if(!paused&&slides().length>1)show(i+1)},5000)}
-  window.addEventListener('load',function(){build();start()});
+  // swipe the photos on phones
+  var sx=null,sy=0;
+  box.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+  box.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;
+    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){show(i+(dx<0?1:-1));start()}},{passive:true});
+  // load the other photos only after the page itself has loaded
+  window.addEventListener('load',function(){box.querySelectorAll('img[data-src]').forEach(function(im){im.srcset=im.getAttribute('data-srcset');im.src=im.getAttribute('data-src');im.removeAttribute('data-src');im.removeAttribute('data-srcset')});build();start()});
+})();
+</script>
+<script>
+(function(){
+  // ---------- mobile menu ----------
+  var hd=document.getElementById('siteHeader'),btn=document.getElementById('menuBtn');
+  function setMenu(open){hd.classList.toggle('open',open);btn.setAttribute('aria-expanded',open);btn.setAttribute('aria-label',open?'Close menu':'Open menu')}
+  btn.addEventListener('click',function(){setMenu(!hd.classList.contains('open'))});
+  document.getElementById('mainNav').addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')setMenu(false)});
+  document.addEventListener('click',function(e){if(hd.classList.contains('open')&&!hd.contains(e.target))setMenu(false)});
+
+  // ---------- book in 30 seconds ----------
+  var f=document.getElementById('bkForm'),msg=document.getElementById('bkMsg'),send=document.getElementById('bkSend'),
+      sendText=document.getElementById('bkSendText'),dateIn=f.elements.date,WA='https://wa.me/923219554651?text=';
+  dateIn.min=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+  function val(n){var el=f.querySelector('input[name="'+n+'"]:checked');return el?el.value:''}
+  function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function build(){
+    var svc=val('svc'),city=val('city'),area=f.elements.area.value.trim(),when=val('when'),from=val('from');
+    dateIn.classList.toggle('show',when==='date');
+    if(when==='date'){when=dateIn.value?new Date(dateIn.value+'T12:00').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'}):"I'll confirm the date"}
+    var where=[area,city].filter(Boolean).join(', ');
+    var lines=['Assalam o Alaikum Amanat team,','',"I'd like to book: "+(svc||'…')];
+    if(where)lines.push('Where: '+where);
+    if(when)lines.push('When: '+when);
+    if(from)lines.push('I live in '+from+'.');
+    lines.push('','Please send me the price.');
+    var text=lines.join('\n');
+    msg.innerHTML=esc(text).replace('…','<span class="ph">choose a service</span>')+'<small>now</small>';
+    f.classList.remove('need');
+    send.classList.toggle('off',!svc);send.setAttribute('aria-disabled',!svc);
+    sendText.textContent=svc?'Send on WhatsApp':'Choose a service first';
+    send.href=svc?WA+encodeURIComponent(text):'https://wa.me/923219554651';
+  }
+  f.addEventListener('change',build);f.addEventListener('input',build);
+  f.addEventListener('submit',function(e){e.preventDefault()});
+  send.addEventListener('click',function(e){if(!val('svc')){e.preventDefault();f.classList.add('need');
+    f.querySelector('.bk-svc').scrollIntoView({behavior:'smooth',block:'center'})}});
+  build();
+
+  // ---------- swipeable services and plans (phones and tablets) ----------
+  var mq=window.matchMedia('(max-width:900px)');
+  document.querySelectorAll('[data-car]').forEach(function(car){
+    var cards=[].slice.call(car.children),tabs=document.createElement('div'),hint=document.createElement('p'),ind=document.createElement('span'),cur=-1;
+    var withIcons=!!cards[0].querySelector('.svc-icon svg');
+    tabs.className='car-tabs'+(withIcons?' icons':'');tabs.setAttribute('role','group');tabs.setAttribute('aria-label','Choose one');
+    ind.className='car-ind';ind.setAttribute('aria-hidden','true');tabs.appendChild(ind);
+    cards.forEach(function(c,k){var b=document.createElement('button');b.type='button';
+      if(withIcons){b.appendChild(c.querySelector('.svc-icon svg').cloneNode(true))}
+      var l=document.createElement('span');l.textContent=c.getAttribute('data-short');b.appendChild(l);
+      b.addEventListener('click',function(){go(k,true)});tabs.appendChild(b)});
+    var btns=[].slice.call(tabs.querySelectorAll('button'));
+    function slide(){var b=btns[cur];if(!b||!b.offsetWidth)return;ind.style.width=b.offsetWidth+'px';ind.style.transform='translateX('+b.offsetLeft+'px)'}
+    car.parentNode.insertBefore(tabs,car);
+    hint.className='car-hint m-only';hint.textContent='Swipe to see all '+cards.length+' →';
+    car.parentNode.insertBefore(hint,car.nextSibling);
+    function go(k,smooth){var c=cards[k];car.scrollTo({left:c.offsetLeft-(car.clientWidth-c.offsetWidth)/2,behavior:smooth?'smooth':'auto'})}
+    function mark(){var mid=car.scrollLeft+car.clientWidth/2,best=0,bd=1e9;
+      cards.forEach(function(c,k){var d=Math.abs(c.offsetLeft+c.offsetWidth/2-mid);if(d<bd){bd=d;best=k}});
+      if(car.scrollLeft>=car.scrollWidth-car.clientWidth-2)best=cards.length-1;
+      if(car.scrollLeft<=2)best=0;
+      if(best!==cur){cur=best;btns.forEach(function(b,k){b.classList.toggle('on',k===best);b.setAttribute('aria-pressed',k===best)});slide()}}
+    car.addEventListener('scroll',function(){window.requestAnimationFrame(mark)},{passive:true});
+    // plans open on the most popular one
+    var start=car.getAttribute('data-car')==='plans'?cards.findIndex(function(c){return c.classList.contains('featured')}):0;
+    function init(){if(mq.matches){go(Math.max(start,0),false)}cur=-1;
+      ind.style.transition='none';mark();ind.offsetWidth;ind.style.transition=''}
+    window.addEventListener('load',init);
+    window.addEventListener('resize',slide);
+    if(mq.addEventListener)mq.addEventListener('change',init);
+  });
 })();
 </script>
 </body>
